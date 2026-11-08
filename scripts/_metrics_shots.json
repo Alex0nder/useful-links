@@ -1,0 +1,142 @@
+[
+  {
+    "id": "hightouch-com",
+    "url": "https://hightouch.com/"
+  },
+  {
+    "id": "tracwell-app",
+    "url": "https://tracwell.app/"
+  },
+  {
+    "id": "huggingface-co-xiaomimimo-mimo-v2-6-pro-rl-blob-main-mimo-v2-6-technical-report",
+    "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf"
+  },
+  {
+    "id": "artificialanalysis-ai",
+    "url": "https://artificialanalysis.ai/"
+  },
+  {
+    "id": "arena-ai-leaderboard-code-webdev",
+    "url": "https://arena.ai/leaderboard/code/webdev"
+  },
+  {
+    "id": "capetowndamlevels-co-za",
+    "url": "https://capetowndamlevels.co.za/"
+  },
+  {
+    "id": "gh-yandex-research-on-efficient-scaling-of-gnns",
+    "url": "https://github.com/yandex-research/On-Efficient-Scaling-Of-GNNs"
+  },
+  {
+    "id": "phbench-com",
+    "url": "https://www.phbench.com/"
+  },
+  {
+    "id": "modelscope-ai-collections-tencent-hunyuan-hy-mt2",
+    "url": "https://modelscope.ai/collections/Tencent-Hunyuan/Hy-MT2"
+  },
+  {
+    "id": "gh-karpathy-nanochat",
+    "url": "https://github.com/karpathy/nanochat"
+  },
+  {
+    "id": "huggingface-co-hesamation-qwen3-6-35b-a3b-claude-4-6-opus-reasoning-distilled-gg",
+    "url": "https://huggingface.co/hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF"
+  },
+  {
+    "id": "gh-timoncool-voxcpm2-portable",
+    "url": "https://github.com/timoncool/VoxCPM2_portable"
+  },
+  {
+    "id": "startuphub-ai",
+    "url": "https://www.startuphub.ai/"
+  },
+  {
+    "id": "huggingface-co-davidau-qwen3-5-21b-claude-4-6-opus-deckard-heretic-uncensored-th",
+    "url": "https://huggingface.co/DavidAU/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking"
+  },
+  {
+    "id": "arcprize-org-leaderboard",
+    "url": "https://arcprize.org/leaderboard"
+  },
+  {
+    "id": "docs-x-ai-developers-models-grok-imagine-video-1-5-preview",
+    "url": "https://docs.x.ai/developers/models/grok-imagine-video-1.5-preview"
+  },
+  {
+    "id": "trends-google-com-trends",
+    "url": "https://trends.google.com/trends"
+  },
+  {
+    "id": "huggingface-co-angelslim-hy-mt1-5-1-8b-1-25bit",
+    "url": "https://huggingface.co/AngelSlim/Hy-MT1.5-1.8B-1.25bit"
+  },
+  {
+    "id": "huggingface-co-fuckself-gpt-sovits-russian",
+    "url": "https://huggingface.co/fuckSelf/GPT-SoVITS-Russian"
+  },
+  {
+    "id": "gh-google-ai-edge-litert",
+    "url": "https://github.com/google-ai-edge/LiteRT"
+  },
+  {
+    "id": "huggingface-co-hauhaucs-qwen3-6-27b-uncensored-hauhaucs-aggressive",
+    "url": "https://huggingface.co/HauhauCS/Qwen3.6-27B-Uncensored-HauhauCS-Aggressive"
+  },
+  {
+    "id": "huggingface-co-hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive",
+    "url": "https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive"
+  },
+  {
+    "id": "huggingface-co-tencent-hy-world-2-0",
+    "url": "https://huggingface.co/tencent/HY-World-2.0"
+  },
+  {
+    "id": "huggingface-co-jason1966-copaw-flash-9b-dataanalyst-lora",
+    "url": "https://huggingface.co/jason1966/CoPaw-Flash-9B-DataAnalyst-LoRA"
+  },
+  {
+    "id": "clarity-microsoft-com-projects-view-u6i54gvnsf-dashboard",
+    "url": "https://clarity.microsoft.com/projects/view/u6i54gvnsf/dashboard?date=Last+3+days"
+  },
+  {
+    "id": "metrica-yandex-com-overview",
+    "url": "https://metrica.yandex.com/overview?id=104541451&period=week&group=day&isMinSamplingEnabled=false%C2%A4cy%3DUSD&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=true"
+  },
+  {
+    "id": "analytics-google-com-analytics-web",
+    "url": "https://analytics.google.com/analytics/web/"
+  },
+  {
+    "id": "metrica-yandex-com-overview-2",
+    "url": "https://metrica.yandex.com/overview?id=105330560&period=week&group=day&isMinSamplingEnabled=false%C2%A4cy%3DUSD&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=true"
+  },
+  {
+    "id": "metrica-yandex-com-list",
+    "url": "https://metrica.yandex.com/list?period=week&group=day"
+  },
+  {
+    "id": "us-posthog-com-project-252068-dashboard-783948",
+    "url": "https://us.posthog.com/project/252068/dashboard/783948"
+  },
+  {
+    "id": "analytics-google-com-analytics-web-2",
+    "url": "https://analytics.google.com/analytics/web/?gastartflowid=9351285"
+  },
+  {
+    "id": "metrica-yandex-com-overview-3",
+    "url": "https://metrica.yandex.com/overview?id=105330560&period=week&group=day&isMinSamplingEnabled=false&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=false%C2%A4cy%3DUSD"
+  },
+  {
+    "id": "metrica-yandex-com-settings",
+    "url": "https://metrica.yandex.com/settings?id=105330560&period=week&group=day&tab=webvisor&isMinSamplingEnabled=false%C2%A4cy%3DUSD&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=false"
+  },
+  {
+    "id": "clarity-microsoft-com-projects-view-t65sbu1swp-dashboard",
+    "url": "https://clarity.microsoft.com/projects/view/t65sbu1swp/dashboard?date=Last+3+days"
+  },
+  {
+    "id": "analytics-google-com-analytics-web-3",
+    "url": "https://analytics.google.com/analytics/web/?authuser=0"
+  }
+]

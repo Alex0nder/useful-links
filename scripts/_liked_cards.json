@@ -1,0 +1,2262 @@
+[
+  {
+    "id": "typicaltue-com",
+    "title": "Typical Tue",
+    "url": "https://typicaltue.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Typical Tue. Typical Tue.",
+    "why": "Design reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kobra-systems-components-navigation-menu",
+    "title": "Kobra / navigation menu",
+    "url": "https://kobra.systems/components/navigation-menu",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Kobra / navigation menu. Kobra Systems components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "beui-dev-charts-status-bar",
+    "title": "BeUI / Status bar chart",
+    "url": "https://beui.dev/charts/status-bar",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "BeUI / Status bar chart. BeUI charts and components.",
+    "why": "Chart / UI kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "hairline-lucasmarkes-com-figures",
+    "title": "Hairline / Figures",
+    "url": "https://hairline.lucasmarkes.com/figures",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Hairline / Figures. Isometric illustrations (Hairline).",
+    "why": "Illustration reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "taostats-io",
+    "title": "TaoStats",
+    "url": "https://taostats.io/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "TaoStats. TaoStats. Bittensor stats.",
+    "why": "Network stats.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "beatapi-io",
+    "title": "BeatAPI",
+    "url": "https://beatapi.io/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "BeatAPI. BeatAPI.",
+    "why": "API product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gahanrao-com",
+    "title": "Gahan Rao",
+    "url": "https://gahanrao.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Gahan Rao. Blur / smear visual effect.",
+    "why": "Effect reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ramp-design",
+    "title": "Ramp",
+    "url": "https://ramp.design/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Ramp. Card stack / card motion effect.",
+    "why": "Motion reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vgpu-sh-examples",
+    "title": "vGPU / Examples",
+    "url": "https://vgpu.sh/examples",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "vGPU / Examples. UI solution examples.",
+    "why": "Component ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ui-aceternity-com-components",
+    "title": "Aceternity / Components",
+    "url": "https://ui.aceternity.com/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Aceternity / Components. Aceternity UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "flaviocopes-com-modern-css-features",
+    "title": "Flavio Copes",
+    "url": "https://flaviocopes.com/modern-css-features/",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay: Flavio Copes.",
+    "why": "Read later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-supermedo-uncharted-pc",
+    "title": "Uncharted PC",
+    "url": "https://github.com/Supermedo/uncharted_pc",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Supermedo, ~2k ⭐. Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo. GPL-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Supermedo",
+        "url": "https://github.com/Supermedo"
+      },
+      {
+        "title": "v0.3 release",
+        "url": "https://github.com/Supermedo/uncharted_pc/releases/tag/v0.3"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "fish-audio-ru-drama-3",
+    "title": "Fish Audio",
+    "url": "https://fish.audio/ru/drama-3/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Fish Audio. Fish Audio Drama 3.",
+    "why": "Voice / drama model.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mws-ru-ii-mws-tables",
+    "title": "MWS",
+    "url": "https://mws.ru/ii-mws-tables/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "MWS. MWS AI tables.",
+    "why": "AI tables product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "psdconf-com",
+    "title": "PSD Conf",
+    "url": "https://psdconf.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "PSD Conf. PSD Conf.",
+    "why": "Conference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "klyaksa-app-en",
+    "title": "Klyaksa",
+    "url": "https://klyaksa.app/en/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Klyaksa. Klyaksa.",
+    "why": "Product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-project-monai-monai",
+    "title": "MONAI",
+    "url": "https://github.com/Project-MONAI/MONAI",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Project-MONAI, ~8.8k ⭐. AI Toolkit for Healthcare Imaging. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "project-monai",
+        "url": "https://project-monai.github.io/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "horizonx-so-tools",
+    "title": "HorizonX",
+    "url": "https://horizonx.so/tools",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "HorizonX. HorizonX tools.",
+    "why": "Tool shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kit-cuedesign-space-components-cell-to-card-calend-b21175",
+    "title": "Cue Design / Calendar expansion",
+    "url": "https://kit.cuedesign.space/components/cell-to-card-calendar-expansion",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Cue Design / Calendar expansion. Components and modules kit.",
+    "why": "Calendar and more.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "spell-sh-docs-chart",
+    "title": "Spell / Chart",
+    "url": "https://spell.sh/docs/chart",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Spell / Chart. Charts and UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "efferd-com-blocks-dashboard",
+    "title": "Efferd / Dashboard",
+    "url": "https://efferd.com/blocks/dashboard",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Efferd / Dashboard. Dashboard and UI blocks.",
+    "why": "Solution blocks.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vgpu-sh-examples-holographic-card",
+    "title": "vGPU / Holographic card",
+    "url": "https://vgpu.sh/examples/holographic-card",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "vGPU / Holographic card. UI solution examples.",
+    "why": "Component ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "docs-lightspark-com-cards-demo",
+    "title": "Lightspark / Cards demo",
+    "url": "https://docs.lightspark.com/cards/demo",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Lightspark / Cards demo. Card demo in Lightspark docs.",
+    "why": "Card UI / payments.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "v0-app-templates-shader-button-qwot8svq9dj",
+    "title": "v0 / Shader button",
+    "url": "https://v0.app/templates/shader-button-QwoT8svq9DJ",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "v0 / Shader button. v0 templates and components.",
+    "why": "UI solution reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "lersent001-github-io-orb",
+    "title": "Orb",
+    "url": "https://lersent001.github.io/orb",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Orb. Orb sphere effect.",
+    "why": "WebGL / orb.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reui-io-blocks-data-grid-base",
+    "title": "ReUI / Data grid",
+    "url": "https://reui.io/blocks/data-grid/base",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "ReUI / Data grid. ReUI components and data grid.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "motion-primitives-com-docs-text-effect",
+    "title": "Motion Primitives / Text effect",
+    "url": "https://motion-primitives.com/docs/text-effect",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Motion Primitives / Text effect. Motion primitives.",
+    "why": "Motion components.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "useplanes-com-components-ai-prompt-composer",
+    "title": "Use Planes / AI prompt composer",
+    "url": "https://useplanes.com/components/ai-prompt-composer",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Use Planes / AI prompt composer. Beautiful components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "magicui-design-docs-components-text-animate",
+    "title": "Magic UI / Text animate",
+    "url": "https://magicui.design/docs/components/text-animate",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Magic UI / Text animate. Magic UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kobra-systems-components-dialog",
+    "title": "Kobra / dialog",
+    "url": "https://kobra.systems/components/dialog",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Kobra / dialog. Kobra Systems components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dotmatrix-zzzzshawn-cloud",
+    "title": "Dotmatrix",
+    "url": "https://dotmatrix.zzzzshawn.cloud/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Dotmatrix. Dot matrix spinners.",
+    "why": "Spinner effects.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "useplanes-com",
+    "title": "Use Planes",
+    "url": "https://useplanes.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Use Planes. Beautiful components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "design-how",
+    "title": "Design How",
+    "url": "https://design.how/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Design How. Design How systems and components.",
+    "why": "DS reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "componentry-dev-docs",
+    "title": "Componentry",
+    "url": "https://componentry.dev/docs",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Componentry. Componentry docs.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "skecher-ui-com-docs",
+    "title": "Skecher UI",
+    "url": "https://skecher-ui.com/docs",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Skecher UI. Skecher UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "useplanes-com-components",
+    "title": "Use Planes",
+    "url": "https://useplanes.com/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Use Planes. Beautiful components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "inspira-ui-com-docs-en-components",
+    "title": "Inspira UI",
+    "url": "https://inspira-ui.com/docs/en/components/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Inspira UI. Inspira UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pro-beui-dev-components",
+    "title": "Pro",
+    "url": "https://pro.beui.dev/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Pro. BeUI Pro components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "baxso-com-playground-pipeline-chart",
+    "title": "Baxso",
+    "url": "https://www.baxso.com/playground/pipeline-chart",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Baxso. Baxso pipeline chart playground.",
+    "why": "Chart demo.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "keylineicons-com-icons",
+    "title": "Keyline Icons",
+    "url": "https://keylineicons.com/icons",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Keyline Icons. Keyline icons.",
+    "why": "Good icon set.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "melies-co-cinematic-techniques",
+    "title": "Melies",
+    "url": "https://melies.co/cinematic-techniques",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Melies. Cinematic video techniques.",
+    "why": "Video craft.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uiarc-dev-components-liquid-tab-bar",
+    "title": "UI Arc",
+    "url": "https://uiarc.dev/components/liquid-tab-bar",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "UI Arc. UI Arc components and effects.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uiarc-dev-components-blocks-revenue-globe",
+    "title": "UI Arc",
+    "url": "https://uiarc.dev/components/blocks/revenue-globe",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "UI Arc. UI Arc components and effects.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "affectui-com-components",
+    "title": "Affect UI",
+    "url": "https://www.affectui.com/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Affect UI. Affect UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "shadcnblocks-com-components",
+    "title": "shadcnblocks",
+    "url": "https://www.shadcnblocks.com/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "shadcnblocks. shadcn blocks.",
+    "why": "Block kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "toggle-supply",
+    "title": "Toggle Supply",
+    "url": "https://www.toggle.supply/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Toggle Supply. Toggle supply.",
+    "why": "UI assets.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "hextaui-com-blocks-models",
+    "title": "Hex UI",
+    "url": "https://hextaui.com/blocks/models",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Hex UI. Beautiful components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "morph-ui-anmol16-workers-dev-morphing-popover",
+    "title": "Morph Ui",
+    "url": "https://morph-ui.anmol16.workers.dev/morphing-popover",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Morph Ui. Morph UI morphing popover.",
+    "why": "Motion UI.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reactbits-dev-components-carousel",
+    "title": "React Bits",
+    "url": "https://reactbits.dev/components/carousel",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "React Bits. React Bits components and backgrounds.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tanstack-com-charts-catalog",
+    "title": "TanStack Charts",
+    "url": "https://tanstack.com/charts/catalog",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "TanStack Charts. TanStack Charts.",
+    "why": "Chart catalog.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "isometric-buildlab-in",
+    "title": "Isometric Buildlab",
+    "url": "https://isometric.buildlab.in/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Isometric Buildlab. Isometric builds.",
+    "why": "Isometric reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "design-how-systems-lime-foundations-radius",
+    "title": "Design How",
+    "url": "https://design.how/systems/lime/foundations/radius",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Design How. Design How systems and components.",
+    "why": "DS reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reactbits-dev-components-lanyard",
+    "title": "React Bits",
+    "url": "https://reactbits.dev/components/lanyard",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "React Bits. React Bits components and backgrounds.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tanstack-com-charts-latest",
+    "title": "TanStack Charts",
+    "url": "https://tanstack.com/charts/latest",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "TanStack Charts. TanStack Charts.",
+    "why": "Chart catalog.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reactbits-dev-backgrounds-sliced-waves",
+    "title": "React Bits",
+    "url": "https://reactbits.dev/backgrounds/sliced-waves",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "React Bits. React Bits components and backgrounds.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pro-alignui-com",
+    "title": "Pro",
+    "url": "https://pro.alignui.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Pro. Align UI Pro.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "hextaui-com-blocks",
+    "title": "Hex UI",
+    "url": "https://hextaui.com/blocks",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Hex UI. Beautiful components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "affectui-com",
+    "title": "Affect UI",
+    "url": "https://www.affectui.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Affect UI. Affect UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mova-ui-com",
+    "title": "Mova UI",
+    "url": "https://mova-ui.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Mova UI. Mova UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "bloom-guibus-dev",
+    "title": "Bloom",
+    "url": "https://bloom.guibus.dev/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Bloom. Bloom UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "transitions-dev-builder",
+    "title": "Transitions",
+    "url": "https://transitions.dev/builder",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Transitions. Transition components.",
+    "why": "Motion UI.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "velora-colorlib-com",
+    "title": "Velora",
+    "url": "https://velora.colorlib.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Velora. Velora.",
+    "why": "Theme / UI.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ui-nuxt-com",
+    "title": "Ui",
+    "url": "https://ui.nuxt.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Ui. Nuxt UI.",
+    "why": "Vue UI kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "inspira-ui-com-docs-en-components-text-animations--3c224f",
+    "title": "Inspira UI",
+    "url": "https://inspira-ui.com/docs/en/components/text-animations/breathing-text",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Inspira UI. Inspira UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "obsidianui-dev-components",
+    "title": "Obsidian UI",
+    "url": "https://www.obsidianui.dev/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Obsidian UI. Obsidian UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "paceui-com-components-tanstack-charts-gauge",
+    "title": "Pace UI",
+    "url": "https://paceui.com/components/tanstack-charts/gauge",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Pace UI. Pace UI.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "spaceui-one-components-tick-slider",
+    "title": "Space UI",
+    "url": "https://www.spaceui.one/components/tick-slider",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Space UI. Space UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "spaceui-one-components",
+    "title": "Space UI",
+    "url": "https://www.spaceui.one/components",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Space UI. Space UI components.",
+    "why": "Component kit.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "cj-com-en-gb-publisher-partners-booking-com-sign-up",
+    "title": "CJ Affiliate",
+    "url": "https://www.cj.com/en-gb/publisher/partners/booking.com/sign-up",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "CJ Affiliate. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mindtrip-ai-chat-8999992",
+    "title": "Mindtrip",
+    "url": "https://mindtrip.ai/chat/8999992",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Mindtrip. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mindtrip-ai-business",
+    "title": "Mindtrip",
+    "url": "https://mindtrip.ai/business",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Mindtrip. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "app-notion-com-p-2eb893431909472b947283cc2b303ed3",
+    "title": "App",
+    "url": "https://app.notion.com/p/2eb893431909472b947283cc2b303ed3",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "App. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "entryconditions-com-passport-russia",
+    "title": "Entry Conditions",
+    "url": "https://entryconditions.com/passport/russia",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Entry Conditions. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "forum-awd-ru",
+    "title": "Forum",
+    "url": "https://forum.awd.ru/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Forum. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "georgia-to-ru-places-to-go-adjara-batumi-batumi-ca-b0804c",
+    "title": "Georgia.to",
+    "url": "https://georgia.to/ru/places-to-go/adjara/batumi/batumi-catholic-church/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Georgia.to. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "travelgui-pro-ru-countries-serbia",
+    "title": "TravelGui",
+    "url": "https://travelgui.pro/ru/countries/serbia/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "TravelGui. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "travelpassport-ge-map",
+    "title": "Travel Passport GE",
+    "url": "https://travelpassport.ge/map",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Travel Passport GE. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "projecteur-space",
+    "title": "Projecteur",
+    "url": "https://projecteur.space/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Projecteur. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "passportindex-org-ru-byindividualrank-php",
+    "title": "Passport Index",
+    "url": "https://www.passportindex.org/ru/byIndividualRank.php",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Passport Index. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "cj-com",
+    "title": "CJ Affiliate",
+    "url": "https://www.cj.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "CJ Affiliate. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tprice-app-en",
+    "title": "TPrice",
+    "url": "https://www.tprice.app/en",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "TPrice. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "cafeto-ru-blog-raznovidnosti-kofe-raznovidnosti-ko-9758e5",
+    "title": "Cafeto",
+    "url": "https://cafeto.ru/blog/raznovidnosti-kofe/raznovidnosti-kofe-kolumbii/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Cafeto. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reddit-com-r-pourover-comments-1onk3ra-whats-the-b-ad6cd8",
+    "title": "Reddit",
+    "url": "https://www.reddit.com/r/pourover/comments/1onk3ra/whats_the_best_colombian_coffee_youve_ever_tried/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Reddit. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "coiaf-app",
+    "title": "Coiaf",
+    "url": "https://coiaf.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Coiaf. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "justadvisors-ge-blog-pereezd-v-gruziu-2026",
+    "title": "Just Advisors",
+    "url": "https://justadvisors.ge/blog/pereezd-v-gruziu-2026",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Just Advisors. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "expedia-com",
+    "title": "Expedia",
+    "url": "https://www.expedia.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Expedia. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "worldpackers-com",
+    "title": "Worldpackers",
+    "url": "https://www.worldpackers.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Worldpackers. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "workaway-info-en-hostlist-europe-rs",
+    "title": "Workaway",
+    "url": "https://www.workaway.info/en/hostlist/europe/rs",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Workaway. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-how-do-you-accidentally-run-for-presid-83141b",
+    "title": "UX Collective",
+    "url": "https://uxdesign.cc/how-do-you-accidentally-run-for-president-of-iceland-0d71a4785a1e",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "UX Collective. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "emirates-com-english-before-you-fly-visa-passport--cd2c78",
+    "title": "Emirates",
+    "url": "https://www.emirates.com/english/before-you-fly/visa-passport-information/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Emirates. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "chronotrains-com-en",
+    "title": "Chronotrains",
+    "url": "https://www.chronotrains.com/en",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "travel"
+    ],
+    "about": "Chronotrains. Travel / relocation link.",
+    "why": "Travel shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "thorchain-org-swap",
+    "title": "THORChain",
+    "url": "https://thorchain.org/swap",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "crypto"
+    ],
+    "about": "THORChain. Token swap.",
+    "why": "DEX / swap.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "metamask-io-swaps",
+    "title": "MetaMask Swaps",
+    "url": "https://metamask.io/swaps",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "crypto"
+    ],
+    "about": "MetaMask Swaps. Token swap.",
+    "why": "DEX / swap.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "simpleswap-io",
+    "title": "SimpleSwap",
+    "url": "https://simpleswap.io/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "crypto"
+    ],
+    "about": "SimpleSwap. Token swap.",
+    "why": "DEX / swap.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pancakeswap-finance-swap",
+    "title": "PancakeSwap",
+    "url": "https://pancakeswap.finance/swap",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "crypto"
+    ],
+    "about": "PancakeSwap. Token swap.",
+    "why": "DEX / swap.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "eservices-rs-ge-login-aspx",
+    "title": "RS.GE eServices",
+    "url": "https://eservices.rs.ge/Login.aspx",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "ops",
+      "georgia"
+    ],
+    "about": "RS.GE eServices. Georgia government / residency service.",
+    "why": "Georgia ops.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "labourmigration-moh-gov-ge",
+    "title": "Labour Migration GE",
+    "url": "https://labourmigration.moh.gov.ge/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "ops",
+      "georgia"
+    ],
+    "about": "Labour Migration GE. Georgia government / residency service.",
+    "why": "Georgia ops.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "eservices-rs-ge-servicerequests-aspx",
+    "title": "RS.GE eServices",
+    "url": "https://eservices.rs.ge/ServiceRequests.aspx",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "ops",
+      "georgia"
+    ],
+    "about": "RS.GE eServices. Georgia government / residency service.",
+    "why": "Georgia ops.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "viagogo-com-ww-affiliates",
+    "title": "Viagogo",
+    "url": "https://www.viagogo.com/ww/affiliates",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Viagogo. Viagogo affiliates. Tickets.",
+    "why": "Ticketing affiliate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "developer-ticketmaster-com-products-and-docs-apis--ad337f",
+    "title": "Developer",
+    "url": "https://developer.ticketmaster.com/products-and-docs/apis/discovery-api/v2/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Developer. Ticketmaster Discovery API.",
+    "why": "Tickets API.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "arqfinance-com-en-mx",
+    "title": "Arq Finance",
+    "url": "https://www.arqfinance.com/en-MX",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Arq Finance. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "harmonic-ai",
+    "title": "Harmonic",
+    "url": "https://harmonic.ai/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Harmonic. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "shopify-com-ge",
+    "title": "Shopify GE",
+    "url": "https://www.shopify.com/ge",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Shopify GE. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "linkedin-com-company-eurosignofficial-jobs",
+    "title": "LinkedIn EuroSign jobs",
+    "url": "https://www.linkedin.com/company/eurosignofficial/jobs/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "LinkedIn EuroSign jobs. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "eurosign-com-en",
+    "title": "EuroSign",
+    "url": "https://www.eurosign.com/en/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "EuroSign. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "metalab-com",
+    "title": "MetaLab",
+    "url": "https://www.metalab.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "MetaLab. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "archive-org-details-vvedeniye-v-talmud-rav-adin-sh-f6b346",
+    "title": "Archive.org Talmud",
+    "url": "https://archive.org/details/vvedeniye-v-talmud-rav-adin-shteynzalts-1993",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Archive.org Talmud. Business / partnership link.",
+    "why": "Business shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "signin-aws-amazon-com",
+    "title": "AWS Sign-in",
+    "url": "https://signin.aws.amazon.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "AWS Sign-in. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "oracle-com",
+    "title": "Oracle",
+    "url": "https://www.oracle.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "Oracle. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "neon-com-blog-neon-backend-is-ga",
+    "title": "Neon",
+    "url": "https://neon.com/blog/neon-backend-is-ga",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "Neon. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "aws-amazon-com-ru-free-storage",
+    "title": "AWS",
+    "url": "https://aws.amazon.com/ru/free/storage/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "AWS. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vc-ru-dev-1626027-besplatnoe-hranilishe-failov-v-r-140458",
+    "title": "vc.ru",
+    "url": "https://vc.ru/dev/1626027-besplatnoe-hranilishe-failov-v-rossiiskih-realiyah",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "vc.ru. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "instacloud-com",
+    "title": "InstaCloud",
+    "url": "https://www.instacloud.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "InstaCloud. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "zomro-com-rus-cheap-vps",
+    "title": "Zomro",
+    "url": "https://zomro.com/rus/cheap-vps",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "cloud",
+      "dev"
+    ],
+    "about": "Zomro. Cloud / hosting.",
+    "why": "Infra shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "y-uno-en-product-payouts",
+    "title": "Yuno",
+    "url": "https://www.y.uno/en/product/payouts",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Yuno. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "jeton-com",
+    "title": "Jeton",
+    "url": "https://www.jeton.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Jeton. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "wise-com-ru-currency-converter-usd-to-gel-rate",
+    "title": "Wise",
+    "url": "https://wise.com/ru/currency-converter/usd-to-gel-rate",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Wise. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mal-ai",
+    "title": "Mal.ai",
+    "url": "https://www.mal.ai/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Mal.ai. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "infini-money",
+    "title": "Infini",
+    "url": "https://www.infini.money/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Infini. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mcp-crypto-com-docs",
+    "title": "Crypto.com MCP",
+    "url": "https://mcp.crypto.com/docs",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Crypto.com MCP. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "cincin-cards",
+    "title": "Cincin Cards",
+    "url": "https://cincin.cards/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Cincin Cards. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-thefear078-phobia-wallet",
+    "title": "Phobia Wallet",
+    "url": "https://github.com/thefear078/Phobia-Wallet",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "thefear078, ~15 ⭐. Privacy wallet (high level).",
+    "why": "Reference only, not a how-to.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "anodos-finance-en",
+    "title": "Anodos",
+    "url": "https://anodos.finance/en",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Anodos. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "shakepay-com-card",
+    "title": "Shakepay",
+    "url": "https://shakepay.com/card",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Shakepay. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "claude-com-resources-articles-claude-for-financial-advisors",
+    "title": "Claude for advisors",
+    "url": "https://claude.com/resources/articles/claude-for-financial-advisors",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Claude for advisors. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "revolut-com-bank-account",
+    "title": "Revolut",
+    "url": "https://www.revolut.com/bank-account/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Revolut. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "sportech-com-sa",
+    "title": "Sportech",
+    "url": "https://www.sportech.com.sa/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Sportech. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "deblock-com-en",
+    "title": "Deblock",
+    "url": "https://deblock.com/en",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Deblock. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "sovrae-io",
+    "title": "Sovrae",
+    "url": "https://sovrae.io/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Sovrae. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "todey-xyz-card-easy-card",
+    "title": "Todey Easy Card",
+    "url": "https://www.todey.xyz/card/easy-card/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Todey Easy Card. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pay-ethena-fi",
+    "title": "Ethena Pay",
+    "url": "https://pay.ethena.fi/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Ethena Pay. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "picpay-com-pt-br-pj",
+    "title": "PicPay",
+    "url": "https://picpay.com/pt-br/pj",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "PicPay. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "plasma-org",
+    "title": "Plasma",
+    "url": "https://www.plasma.org/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Plasma. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "meandu-com",
+    "title": "Me&U",
+    "url": "https://www.meandu.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Me&U. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "paybis-com-sell-bitcoin",
+    "title": "Paybis",
+    "url": "https://paybis.com/sell-bitcoin/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Paybis. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "stripe-com-use-cases-crypto",
+    "title": "Stripe",
+    "url": "https://stripe.com/use-cases/crypto",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Stripe. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "app-keepz-me",
+    "title": "Keepz",
+    "url": "https://app.keepz.me/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Keepz. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-slashapp",
+    "title": "@slashapp on X",
+    "url": "https://x.com/slashapp",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "@slashapp on X. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ramp-com-accounts-receivable",
+    "title": "Ramp",
+    "url": "https://ramp.com/accounts-receivable",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Ramp. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kontu-io",
+    "title": "Kontu",
+    "url": "https://kontu.io/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Kontu. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dualentry-com",
+    "title": "Dual Entry",
+    "url": "https://www.dualentry.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Dual Entry. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "docs-payb-is-docs-about-us",
+    "title": "Paybis docs",
+    "url": "https://docs.payb.is/docs/about-us",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Paybis docs. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "avobank-uz-uz",
+    "title": "Avo Bank",
+    "url": "https://avobank.uz/uz",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Avo Bank. Finance / payments product.",
+    "why": "Fintech shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "wise-com-gb-virtual-card",
+    "title": "Wise",
+    "url": "https://wise.com/gb/virtual-card/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "cards"
+    ],
+    "about": "Wise. Cards / issuing.",
+    "why": "Card product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mexc-com-buy-crypto-mexc-card",
+    "title": "MEXC Card",
+    "url": "https://www.mexc.com/buy-crypto/mexc-card",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "cards"
+    ],
+    "about": "MEXC Card. Cards / issuing.",
+    "why": "Card product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "infini-money-products-corporate-cards",
+    "title": "Infini",
+    "url": "https://www.infini.money/products/corporate-cards",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "cards"
+    ],
+    "about": "Infini. Cards / issuing.",
+    "why": "Card product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "karman-pay-com",
+    "title": "Karman Pay",
+    "url": "https://karman-pay.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "cards"
+    ],
+    "about": "Karman Pay. Cards / issuing.",
+    "why": "Card product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-open-finance-lab-agentictrading",
+    "title": "Agentic Trading",
+    "url": "https://github.com/Open-Finance-Lab/AgenticTrading",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "Open-Finance-Lab, ~785 ⭐. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Agentic Trading Lab",
+        "url": "https://agentic-trading-lab.vercel.app/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-deepentropy-tvscreener",
+    "title": "TV Screener",
+    "url": "https://github.com/deepentropy/tvscreener",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "deepentropy, ~1.7k ⭐. TradingView Screener API - Stock, Crypto, Forex, Bond, Futures, Coin. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "app-hyperliquid-xyz-trade",
+    "title": "Hyperliquid",
+    "url": "https://app.hyperliquid.xyz/trade",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "Hyperliquid. Trading / markets.",
+    "why": "Trading shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "arkm-com-api",
+    "title": "Arkham API",
+    "url": "https://arkm.com/api",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "Arkham API. Trading / markets.",
+    "why": "Trading shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "emcd-io-ru",
+    "title": "EMCD",
+    "url": "https://emcd.io/ru/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "EMCD. Trading / markets.",
+    "why": "Trading shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "sahi-com",
+    "title": "Sahi",
+    "url": "https://www.sahi.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "Sahi. Trading / markets.",
+    "why": "Trading shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "capital-com-en-int",
+    "title": "Capital.com",
+    "url": "https://capital.com/en-int",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "Capital.com. Trading / markets.",
+    "why": "Trading shelf.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "hedgineer-ai-content-generative-ui-skills-vs-mcp-apps",
+    "title": "Hedgineer",
+    "url": "https://hedgineer.ai/content/generative-ui-skills-vs-mcp-apps",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech",
+      "trading"
+    ],
+    "about": "Hedgineer. Trading / markets.",
+    "why": "Trading shelf.",
+    "related": [],
+    "image": null
+  }
+]

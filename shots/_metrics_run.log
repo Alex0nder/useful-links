@@ -1,0 +1,74 @@
+todo 35 of 15912
+open hightouch-com  https://hightouch.com/
+shot hightouch-com
+open tracwell-app  https://tracwell.app/
+shot tracwell-app
+open huggingface-co-xiaomimimo-mimo-v2-6-pro-rl-blob-main-mimo-v2-6-technical-report  https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf
+shot huggingface-co-xiaomimimo-mimo-v2-6-pro-rl-blob-main-mimo-v2-6-technical-report
+open artificialanalysis-ai  https://artificialanalysis.ai/
+shot artificialanalysis-ai
+open arena-ai-leaderboard-code-webdev  https://arena.ai/leaderboard/code/webdev
+shot arena-ai-leaderboard-code-webdev
+open capetowndamlevels-co-za  https://capetowndamlevels.co.za/
+shot capetowndamlevels-co-za
+open gh-yandex-research-on-efficient-scaling-of-gnns  https://github.com/yandex-research/On-Efficient-Scaling-Of-GNNs
+shot gh-yandex-research-on-efficient-scaling-of-gnns
+open phbench-com  https://www.phbench.com/
+shot phbench-com
+open modelscope-ai-collections-tencent-hunyuan-hy-mt2  https://modelscope.ai/collections/Tencent-Hunyuan/Hy-MT2
+shot modelscope-ai-collections-tencent-hunyuan-hy-mt2
+open gh-karpathy-nanochat  https://github.com/karpathy/nanochat
+shot gh-karpathy-nanochat
+open huggingface-co-hesamation-qwen3-6-35b-a3b-claude-4-6-opus-reasoning-distilled-gg  https://huggingface.co/hesamation/Qwen3.6-35B-A3B-Claude-4.6-Opus-Reasoning-Distilled-GGUF
+shot huggingface-co-hesamation-qwen3-6-35b-a3b-claude-4-6-opus-reasoning-distilled-gg
+open gh-timoncool-voxcpm2-portable  https://github.com/timoncool/VoxCPM2_portable
+shot gh-timoncool-voxcpm2-portable
+open startuphub-ai  https://www.startuphub.ai/
+shot startuphub-ai
+open huggingface-co-davidau-qwen3-5-21b-claude-4-6-opus-deckard-heretic-uncensored-th  https://huggingface.co/DavidAU/Qwen3.5-21B-Claude-4.6-Opus-Deckard-Heretic-Uncensored-Thinking
+shot huggingface-co-davidau-qwen3-5-21b-claude-4-6-opus-deckard-heretic-uncensored-th
+open arcprize-org-leaderboard  https://arcprize.org/leaderboard
+shot arcprize-org-leaderboard
+open docs-x-ai-developers-models-grok-imagine-video-1-5-preview  https://docs.x.ai/developers/models/grok-imagine-video-1.5-preview
+shot docs-x-ai-developers-models-grok-imagine-video-1-5-preview
+open trends-google-com-trends  https://trends.google.com/trends
+shot trends-google-com-trends
+open huggingface-co-angelslim-hy-mt1-5-1-8b-1-25bit  https://huggingface.co/AngelSlim/Hy-MT1.5-1.8B-1.25bit
+shot huggingface-co-angelslim-hy-mt1-5-1-8b-1-25bit
+open huggingface-co-fuckself-gpt-sovits-russian  https://huggingface.co/fuckSelf/GPT-SoVITS-Russian
+shot huggingface-co-fuckself-gpt-sovits-russian
+open gh-google-ai-edge-litert  https://github.com/google-ai-edge/LiteRT
+shot gh-google-ai-edge-litert
+open huggingface-co-hauhaucs-qwen3-6-27b-uncensored-hauhaucs-aggressive  https://huggingface.co/HauhauCS/Qwen3.6-27B-Uncensored-HauhauCS-Aggressive
+shot huggingface-co-hauhaucs-qwen3-6-27b-uncensored-hauhaucs-aggressive
+open huggingface-co-hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive  https://huggingface.co/HauhauCS/Qwen3.6-35B-A3B-Uncensored-HauhauCS-Aggressive
+shot huggingface-co-hauhaucs-qwen3-6-35b-a3b-uncensored-hauhaucs-aggressive
+open huggingface-co-tencent-hy-world-2-0  https://huggingface.co/tencent/HY-World-2.0
+shot huggingface-co-tencent-hy-world-2-0
+open huggingface-co-jason1966-copaw-flash-9b-dataanalyst-lora  https://huggingface.co/jason1966/CoPaw-Flash-9B-DataAnalyst-LoRA
+shot huggingface-co-jason1966-copaw-flash-9b-dataanalyst-lora
+open clarity-microsoft-com-projects-view-u6i54gvnsf-dashboard  https://clarity.microsoft.com/projects/view/u6i54gvnsf/dashboard?date=Last+3+days
+shot clarity-microsoft-com-projects-view-u6i54gvnsf-dashboard
+25/35 failed=1 eta=1m
+open metrica-yandex-com-overview  https://metrica.yandex.com/overview?id=104541451&period=week&group=day&isMinSamplingEnabled=false%C2%A4cy%3DUSD&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=true
+shot metrica-yandex-com-overview
+open analytics-google-com-analytics-web  https://analytics.google.com/analytics/web/
+shot analytics-google-com-analytics-web
+open metrica-yandex-com-overview-2  https://metrica.yandex.com/overview?id=105330560&period=week&group=day&isMinSamplingEnabled=false%C2%A4cy%3DUSD&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=true
+shot metrica-yandex-com-overview-2
+open metrica-yandex-com-list  https://metrica.yandex.com/list?period=week&group=day
+shot metrica-yandex-com-list
+open us-posthog-com-project-252068-dashboard-783948  https://us.posthog.com/project/252068/dashboard/783948
+shot us-posthog-com-project-252068-dashboard-783948
+open analytics-google-com-analytics-web-2  https://analytics.google.com/analytics/web/?gastartflowid=9351285
+shot analytics-google-com-analytics-web-2
+open metrica-yandex-com-overview-3  https://metrica.yandex.com/overview?id=105330560&period=week&group=day&isMinSamplingEnabled=false&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=false%C2%A4cy%3DUSD
+shot metrica-yandex-com-overview-3
+open metrica-yandex-com-settings  https://metrica.yandex.com/settings?id=105330560&period=week&group=day&tab=webvisor&isMinSamplingEnabled=false%C2%A4cy%3DUSD&attr=%7B%22attributionId%22%3A%22LastSign%22%2C%22isCrossDevice%22%3Afalse%7D&isUndefinedEnabled=false
+shot metrica-yandex-com-settings
+open clarity-microsoft-com-projects-view-t65sbu1swp-dashboard  https://clarity.microsoft.com/projects/view/t65sbu1swp/dashboard?date=Last+3+days
+shot clarity-microsoft-com-projects-view-t65sbu1swp-dashboard
+open analytics-google-com-analytics-web-3  https://analytics.google.com/analytics/web/?authuser=0
+shot analytics-google-com-analytics-web-3
+35/35 failed=1 eta=0m
+finished: 336 with images, 1 failed

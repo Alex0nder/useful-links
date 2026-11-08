@@ -1,0 +1,6 @@
+.DS_Store
+.cursor/
+.dev.log
+.dev.pid
+.dev.port
+data/links.js.bak-*

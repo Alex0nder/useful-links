@@ -1,0 +1,6016 @@
+[
+  {
+    "id": "getartcraft-com-apps",
+    "title": "ArtCraft Apps",
+    "url": "https://getartcraft.com/apps",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "creative"
+    ],
+    "about": "ArtCraft. App hub for the craft suite.",
+    "why": "Entry to FigCraft and related apps.",
+    "related": [
+      {
+        "title": "storytold",
+        "url": "https://github.com/storytold"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "x-com-eliakuratli-2107743325294068148",
+    "title": "@eliakuratli on X",
+    "url": "https://x.com/eliakuratli/status/2107743325294068148",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @eliakuratli.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dsgners-ru-clost-76957-kak-oformit-keys-chtobyi-eg-b0fdc1",
+    "title": "DSGNers",
+    "url": "https://dsgners.ru/clost/76957-kak-oformit-keys-chtobyi-ego-dosmotreli-do-kontsa",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "DSGNers. Design community / cases (RU).",
+    "why": "Case studies in Russian.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "prompt-motion-com",
+    "title": "Prompt Motion",
+    "url": "https://prompt-motion.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Prompt Motion. Motion design from prompts.",
+    "why": "Prompt to motion reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "muse-ai",
+    "title": "Muse",
+    "url": "https://muse.ai/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Muse. AI video platform.",
+    "why": "Generate and edit video with AI.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dmvdsgn-com",
+    "title": "DMV Design",
+    "url": "https://dmvdsgn.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "DMV Design studio site.",
+    "why": "Studio portfolio.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "meltkit-com",
+    "title": "Meltkit",
+    "url": "https://meltkit.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Meltkit product site.",
+    "why": "Tool to evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-numman-ali-openskills",
+    "title": "OpenSkills",
+    "url": "https://github.com/numman-ali/openskills",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "numman-ali, ~10.8k ⭐. Universal skills loader for AI coding agents - npm i -g openskills.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "bacardin-vercel-app-ru",
+    "title": "Bacardin",
+    "url": "https://bacardin.vercel.app/ru",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Bacardin. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kaggle-com-competitions-name-that-llm",
+    "title": "Kaggle",
+    "url": "https://www.kaggle.com/competitions/name-that-llm",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Kaggle. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "teamtailor-com-en",
+    "title": "Teamtailor",
+    "url": "https://www.teamtailor.com/en/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Teamtailor. Hiring / careers site platform.",
+    "why": "Employer branding ATS.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "designminis-com-tools-matcap",
+    "title": "Design Minis",
+    "url": "https://www.designminis.com/tools/matcap",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Design Minis tools (MatCap).",
+    "why": "Small design utilities.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "adcode-bluethenics-com-i-wps95q9",
+    "title": "Bluethenics Adcode",
+    "url": "https://adcode.bluethenics.com/i/wps95q9",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Bluethenics Adcode. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "primefold-ai",
+    "title": "PrimeFold",
+    "url": "https://primefold.ai/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "PrimeFold. AI product.",
+    "why": "AI tool to watch.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "newmaterial-ai",
+    "title": "New Material",
+    "url": "https://newmaterial.ai/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "New Material. AI materials.",
+    "why": "Creative AI reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "onfus-com",
+    "title": "Onfus",
+    "url": "https://onfus.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Onfus product site.",
+    "why": "Product to try.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "claudeskills-org",
+    "title": "Claude Skills",
+    "url": "https://www.claudeskills.org/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Claude Skills directory.",
+    "why": "Find and share Claude skills.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "huggingface-co-ttindall-qwen3-8-27b-defiance-uncen-b0ac81",
+    "title": "ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
+    "url": "https://huggingface.co/ttindall/Qwen3.8-27B-Defiance-Uncensored-MTP-GGUF",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Hugging Face model or space.",
+    "why": "Model to try.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "navyaataneja-com",
+    "title": "Navya Ataneja",
+    "url": "https://www.navyaataneja.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Navya Ataneja. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "divriots-com-image-to-design",
+    "title": "image.to.design",
+    "url": "https://divriots.com/image.to.design",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "image.to.design by Divriots.",
+    "why": "Import visuals into design.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "krea-ai-models-krea-3-beta",
+    "title": "Krea",
+    "url": "https://www.krea.ai/models/krea-3-beta",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "creative",
+      "media-video"
+    ],
+    "about": "Krea. Generative models (Krea 3 beta).",
+    "why": "Image model playground.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "figma-com-community-plugin-1091699858690508711-text-hunter",
+    "title": "Text Hunter",
+    "url": "https://www.figma.com/community/plugin/1091699858690508711/text-hunter",
+    "group": "figma",
+    "section": "Figma",
+    "types": [
+      "figma",
+      "plugin"
+    ],
+    "about": "Text Hunter. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "davidtheophine-com",
+    "title": "David Theophine",
+    "url": "https://www.davidtheophine.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "David Theophine. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kling-ai-app",
+    "title": "Kling",
+    "url": "https://kling.ai/app",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Kling. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxtigers-com-post-heuristics-infographics",
+    "title": "UX Tigers",
+    "url": "https://www.uxtigers.com/post/heuristics-infographics",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay or article: UX Tigers.",
+    "why": "Read and save ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pancake-ai",
+    "title": "Pancake",
+    "url": "https://pancake.ai/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Pancake AI.",
+    "why": "AI product to watch.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "learn-thedesignsystem-guide-p-foundations-maxxing--74ebd8",
+    "title": "Foundations maxxing why your design",
+    "url": "https://learn.thedesignsystem.guide/p/foundations-maxxing-why-your-design",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "The Design System Guide lesson.",
+    "why": "DS learning.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-what-happened-to-the-car-designed-for--d6d2bf",
+    "title": "What happened to the car designed for women by women",
+    "url": "https://uxdesign.cc/what-happened-to-the-car-designed-for-women-by-women-1fdcde8a0bc4",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-the-return-of-the-intuitive-designer-i-6ecc48",
+    "title": "The return of the intuitive designer in the age of ai",
+    "url": "https://uxdesign.cc/the-return-of-the-intuitive-designer-in-the-age-of-ai-6f0ea728d1d0",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pierrickcalvez-com-journal-a-five-minute-guide-to--eb840e",
+    "title": "Pierrick Calvez",
+    "url": "https://www.pierrickcalvez.com/journal/a-five-minute-guide-to-better-typography",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay or article: Pierrick Calvez.",
+    "why": "Read and save ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-ai-nutrition-facts-cbfa8f9874e8",
+    "title": "Ai nutrition facts",
+    "url": "https://uxdesign.cc/ai-nutrition-facts-cbfa8f9874e8",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ldlr-design-field-notes",
+    "title": "LDLR Field Notes",
+    "url": "https://ldlr.design/field-notes",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay or article: LDLR Field Notes.",
+    "why": "Read and save ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-designing-for-an-idea-before-it-exists-25cf0b",
+    "title": "Designing for an idea before it exists",
+    "url": "https://uxdesign.cc/designing-for-an-idea-before-it-exists-ecd8cb19999a",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-are-synthetic-users-really-the-future--b940f4",
+    "title": "Are synthetic users really the future of ux research",
+    "url": "https://uxdesign.cc/are-synthetic-users-really-the-future-of-ux-research-fd76fcb479ec",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-synthetic-users-are-making-me-rethink--6b81a2",
+    "title": "Synthetic users are making me rethink imperfect research",
+    "url": "https://uxdesign.cc/synthetic-users-are-making-me-rethink-imperfect-research-abbadb8ec082",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "learn-thedesignsystem-guide-p-building-blocks-for--fbdddf",
+    "title": "Building blocks for design systems",
+    "url": "https://learn.thedesignsystem.guide/p/building-blocks-for-design-systems",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "The Design System Guide lesson.",
+    "why": "DS learning.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "learn-thedesignsystem-guide-p-34-ai-ux-patterns-mo-8a3148",
+    "title": "34 ai ux patterns most design systems",
+    "url": "https://learn.thedesignsystem.guide/p/34-ai-ux-patterns-most-design-systems",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "The Design System Guide lesson.",
+    "why": "DS learning.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-i-ran-a-7-week-ai-workshop-for-designe-a89a2e",
+    "title": "I ran a 7 week ai workshop for designers that wasnt really about ai",
+    "url": "https://uxdesign.cc/i-ran-a-7-week-ai-workshop-for-designers-that-wasnt-really-about-ai-804035e7b328",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-ai-is-hollowing-out-the-middle-of-desi-707962",
+    "title": "Ai is hollowing out the middle of design leaving an hourglass behind",
+    "url": "https://uxdesign.cc/ai-is-hollowing-out-the-middle-of-design-leaving-an-hourglass-behind-b7069db250fd",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-shots-27221164-sales-operations-saas--6367c2",
+    "title": "27221164 Sales Operations SaaS Dashboard UI",
+    "url": "https://dribbble.com/shots/27221164-Sales-Operations-SaaS-Dashboard-UI",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: 27221164 Sales Operations SaaS Dashboard UI.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mediahuis-nl-en",
+    "title": "Mediahuis",
+    "url": "https://www.mediahuis.nl/en",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Mediahuis. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-google-research-harness2",
+    "title": "Harness2",
+    "url": "https://github.com/google-research/harness2",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "google-research, ~19.4k ⭐. GitHub repository. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-bitnami-sealed-secrets",
+    "title": "Sealed Secrets",
+    "url": "https://github.com/bitnami/sealed-secrets",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "bitnami, ~9.3k ⭐. A Kubernetes controller and tool for one-way encrypted Secrets. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-aicodeking-leanrea",
+    "title": "Leanrea",
+    "url": "https://github.com/aicodeking/leanrea",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "aicodeking, ~2.4k ⭐. One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-tester-army-e2e",
+    "title": "E2e",
+    "url": "https://github.com/tester-army/e2e",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "tester-army, ~11.9k ⭐. Next generation e2e testing framework for web and mobile apps. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "tester.army",
+        "url": "https://tester.army/e2e"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "youtube-com-playlist-22",
+    "title": "YouTube",
+    "url": "https://www.youtube.com/playlist?list=PLSN0qpDfUvTM",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "YouTube. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-soul-ailab-soulx-podcast",
+    "title": "SoulX Podcast",
+    "url": "https://github.com/Soul-AILab/SoulX-Podcast",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Soul-AILab, ~3.6k ⭐. SoulX-Podcast is an inference codebase by the Soul AI team for generating high-fidelity podcasts from text. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-kubernetes-csi-csi-driver-smb",
+    "title": "CSI Driver SMB",
+    "url": "https://github.com/kubernetes-csi/csi-driver-smb",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "kubernetes-csi, ~676 ⭐. This driver allows Kubernetes to access SMB Server on both Linux and Windows nodes. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-maxteabag-sqlit",
+    "title": "sqlit",
+    "url": "https://github.com/Maxteabag/sqlit",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Maxteabag, ~4.9k ⭐. A user friendly TUI for SQL databases. Written in python. Supports SQL server, Mysql, PostreSQL, SQLite, Turso and more. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "elaya-design",
+    "title": "Elaya",
+    "url": "https://elaya.design/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Elaya design site.",
+    "why": "Design reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "onepromptdesign-com",
+    "title": "One Prompt Design",
+    "url": "https://onepromptdesign.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "One Prompt Design. Design from one prompt.",
+    "why": "Prompt-to-UI ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-anthropics-claude-plugins-official",
+    "title": "Claude Plugins Official",
+    "url": "https://github.com/anthropics/claude-plugins-official",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "anthropics, ~44.5k ⭐. Official, Anthropic-managed directory of high quality Claude Code Plugins. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Code",
+        "url": "https://code.claude.com/docs/en/plugins"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-xtool-org-xtool",
+    "title": "xtool",
+    "url": "https://github.com/xtool-org/xtool",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "xtool-org, ~13.7k ⭐. Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Xtool",
+        "url": "https://xtool.sh"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-gradienthq-parallax",
+    "title": "Parallax",
+    "url": "https://github.com/GradientHQ/parallax",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "GradientHQ, ~1.4k ⭐. Parallax is a distributed model serving framework that lets you build your own AI cluster anywhere. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-edostra-marketing-for-founders",
+    "title": "Marketing for Founders",
+    "url": "https://github.com/EdoStra/Marketing-for-Founders",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "EdoStra, ~7.1k ⭐. Practical marketing resources to get the first 10 / 100 / 1000 users for your SaaS / App / Startup. CC-BY-SA-4.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold",
+    "title": "storytold",
+    "url": "https://github.com/storytold",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold. Org behind ArtCraft, FigCraft, FilmCraft and related craft tools.",
+    "why": "Hub for the craft suite repos.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-figcraft",
+    "title": "FigCraft",
+    "url": "https://github.com/storytold/figcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~3.4k ⭐. FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/figcraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-pdfcraft",
+    "title": "PDFCraft",
+    "url": "https://github.com/storytold/pdfcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~17.8k ⭐. PdfCraft: An open-source PDF reader and editor written by scratch in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/printcraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "app-getartcraft-com",
+    "title": "App",
+    "url": "https://app.getartcraft.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "ArtCraft. App hub for the craft suite.",
+    "why": "Entry to FigCraft and related apps.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-designcraft",
+    "title": "DesignCraft",
+    "url": "https://github.com/storytold/designcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~4.8k ⭐. DesignCraft: An open-source page and layout design editor written by scratch in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/designcraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-craft-common-actions",
+    "title": "Craft Common Actions",
+    "url": "https://github.com/storytold/craft-common-actions",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~72 ⭐. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-craft-libs",
+    "title": "Craft Libs",
+    "url": "https://github.com/storytold/craft-libs",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~344 ⭐. Rust libraries for the Craft Apps. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-filmcraft",
+    "title": "FilmCraft",
+    "url": "https://github.com/storytold/filmcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~16.2k ⭐. FilmCraft: An open-source, nonlinear video editor written by scratch in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "FilmCraft",
+        "url": "https://filmcraft.online/"
+      },
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/filmcraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-justxor-awesome-ai-devtools-ru",
+    "title": "Awesome AI DevTools (RU)",
+    "url": "https://github.com/justxor/awesome-ai-devtools-ru",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "justxor, ~23 ⭐. 🤖 Каталог ИИ-инструментов для разработчиков на русском (2026): AI-IDE, Cursor, Copilot, Claude Code, Codex, агенты, MCP, код-ревью, тесты, LLMOps, локальные..",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-enesozturk-dimensional-drawing",
+    "title": "Dimensional Drawing",
+    "url": "https://github.com/enesozturk/dimensional-drawing",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "enesozturk, ~286 ⭐. GitHub repository. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-slee-persis-gvs5h",
+    "title": "GVS5H",
+    "url": "https://github.com/slee-persis/GVS5H",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "slee-persis, ~927 ⭐. GVS5H: Five Qwen3.8-27B Models Match Claude Fable 5 on LiveCodeBench Hard  |  Fable 5 Level Coding for a Fifth the Price - or on a Single GPU. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-zagitta-gpu-unlock",
+    "title": "GPU Unlock",
+    "url": "https://github.com/Zagitta/gpu-unlock",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Zagitta, ~5.2k ⭐. Security or network tooling (high level).",
+    "why": "Reference only, not a how-to.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-hilsetapp-liquid-glass-studio",
+    "title": "Liquid Glass Studio",
+    "url": "https://github.com/hilsetapp/liquid-glass-studio",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "hilsetapp, ~9 ⭐. Design the iOS 26 liquid glass effect visually and copy production-ready CSS or Tailwind in one click. Vanilla JS, zero dependencies, no build step. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Hilsetapp",
+        "url": "https://hilsetapp.github.io/Liquid-glass-studio/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-faceplugin-ltd-open-source-face-recognition-sdk",
+    "title": "Face Recognition SDK",
+    "url": "https://github.com/Faceplugin-ltd/Open-Source-Face-Recognition-SDK",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Faceplugin-ltd, ~2.9k ⭐. Face Recognition, Face Liveness Detection, Face Anti-Spoofing, Face Detection, Face Landmarks, Face Compare, Face Matching, Face Pose, Face Expression, Face..",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Faceplugin",
+        "url": "https://faceplugin.com/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-cathxrsys-patronus",
+    "title": "Patronus",
+    "url": "https://github.com/cathxrsys/patronus",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "cathxrsys, ~17 ⭐. Modern E2EE self-hosted messenger.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-poliakarmai-bybit-ws",
+    "title": "Bybit WS",
+    "url": "https://github.com/poliakarmai/bybit-ws",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "poliakarmai, ~17 ⭐. AI-Native Trading Engine , Bollinger Grid LONG/SHORT. REST API + MCP for AI agents. 24/7 automated trading on Bybit. AGPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "T",
+        "url": "https://t.me/Gridbolbot"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-nota-daw-nota",
+    "title": "Nota",
+    "url": "https://github.com/nota-daw/nota",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "nota-daw, ~158 ⭐. Nota , a free DAW for macOS, Windows and Linux. No subscription, no account , just open it and make music. AGPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Nota Daw",
+        "url": "https://nota-daw.github.io/nota-site/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-hilsetapp-handoff",
+    "title": "handoff",
+    "url": "https://github.com/hilsetapp/handoff",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "hilsetapp, ~7 ⭐. Portable working context for AI coding agents: save your state once, and every agent (Claude Code, Codex, Cursor, Copilot, Gemini CLI) picks it up. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-poliakarmai-gsc",
+    "title": "GSC",
+    "url": "https://github.com/poliakarmai/gsc",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "poliakarmai, ~18 ⭐. GSC , verified remediation engine: SAST that proves exploits (PoC), verifies fixes (Proof-of-Fix), and self-heals CI. Apache 2.0 + Commercial. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-khumorov-computer-network",
+    "title": "Computer Network",
+    "url": "https://github.com/Khumorov/Computer-Network",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Khumorov, ~2 ⭐. Интерактивный конструктор топологий компьютерных сетей на JavaScript. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Khumorov",
+        "url": "https://khumorov.dev/ComputerNetwork"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-fatyzzz-materialfy",
+    "title": "Materialfy",
+    "url": "https://github.com/fatyzzz/materialfy",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "fatyzzz, ~22 ⭐. Native Spotify desktop client in Material 3 Expressive (Rust + librespot + Qt Quick). GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-giahoki-wbp",
+    "title": "WBP",
+    "url": "https://github.com/giahoki/WBP",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "giahoki, ~1 ⭐. Best native port BloodBorne. GPL-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-stackedlol-ascii-sharks",
+    "title": "ASCII Sharks",
+    "url": "https://github.com/stackedlol/ascii-sharks",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "stackedlol, ~828 ⭐. ascii shark components in typescript. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "aidesign-guide-course",
+    "title": "AI Design Guide",
+    "url": "https://www.aidesign.guide/course",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "AI Design Guide. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "stallboerger-com",
+    "title": "Stallboerger",
+    "url": "https://stallboerger.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Stallboerger. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-hashgraph-online-awesome-ai-plugins",
+    "title": "Awesome AI Plugins",
+    "url": "https://github.com/hashgraph-online/awesome-ai-plugins",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "hashgraph-online, ~862 ⭐. A curated list of the best awesome AI plugins for AI assistants including Claude Code, OpenAI Codex / ChatGPT, Gemini, Antigravity, Pi / Oh My Pi, Grok, Open.. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Hol",
+        "url": "https://hol.org/plugins"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-cadcraft",
+    "title": "CADCraft",
+    "url": "https://github.com/storytold/cadcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~6.8k ⭐. CADCraft: computer-aided design and drafting , an open-source, clean-room AutoCAD-style app in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-whitecircle-rise",
+    "title": "Rise",
+    "url": "https://github.com/whitecircle/rise",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "whitecircle, ~137 ⭐. RISE: Red-teaming via Iterative Strategy Evolution (NeurIPS 2026). Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Whitecircle",
+        "url": "https://whitecircle.com/research/rise"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-webkit-webkit",
+    "title": "WebKit",
+    "url": "https://github.com/WebKit/WebKit",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "WebKit, ~10.3k ⭐. Home of the WebKit project, the browser engine used by Safari, Mail, App Store and many other applications on macOS, iOS and Linux.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "huggingface-co-fishaudio-drama-3",
+    "title": "fishaudio/drama-3",
+    "url": "https://huggingface.co/fishaudio/drama-3",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Hugging Face model or space.",
+    "why": "Model to try.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-electron-electron",
+    "title": "Electron",
+    "url": "https://github.com/electron/electron",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "electron, ~123.5k ⭐. :electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Electronjs",
+        "url": "https://electronjs.org"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-m1ckc3s-claude-status-bar",
+    "title": "Claude Status Bar",
+    "url": "https://github.com/m1ckc3s/claude-status-bar",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "m1ckc3s, ~722 ⭐. Menu bar status indicator for Claude Code. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-jerosoler-drawflow",
+    "title": "Drawflow",
+    "url": "https://github.com/jerosoler/Drawflow",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "jerosoler, ~6.2k ⭐. Simple flow library 🖥️🖱️. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Jerosoler",
+        "url": "https://jerosoler.github.io/Drawflow/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-fetchai-innovation-lab-examples",
+    "title": "Innovation Lab Examples",
+    "url": "https://github.com/fetchai/innovation-lab-examples",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "fetchai, ~1.2k ⭐. 80+ production-ready AI agent examples in Python , build autonomous agents, multi-agent systems and agentic AI with uAgents, ASI:One, MCP, A2A, LangChain, Cr.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Innovationlab",
+        "url": "https://innovationlab.fetch.ai/resources/docs/intro"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-furudo-erika-awesome-postman-alternatives",
+    "title": "Awesome Postman Alternatives",
+    "url": "https://github.com/furudo-erika/awesome-postman-alternatives",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "furudo-erika, ~629 ⭐. Awesome API Clients & Postman Alternatives (Open Source, Free, Pro).",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-elie222-rakazo",
+    "title": "Rakazo",
+    "url": "https://github.com/elie222/rakazo",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "elie222, ~5.7k ⭐. Open-source Grok Bot alternative. Choose your own model and sandbox. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Rakazo",
+        "url": "https://rakazo.com"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-arktypeio-arktype",
+    "title": "ArkType",
+    "url": "https://github.com/arktypeio/arktype",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "arktypeio, ~7.9k ⭐. TypeScript's 1:1 validator, optimized from editor to runtime. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Arktype",
+        "url": "https://arktype.io/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-allenai-olmocr",
+    "title": "olmocr",
+    "url": "https://github.com/allenai/olmocr",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "allenai, ~19.8k ⭐. Toolkit for linearizing PDFs for LLM datasets/training. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-k-dense-ai",
+    "title": "K-Dense-AI",
+    "url": "https://github.com/K-Dense-AI",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "K-Dense-AI. GitHub organization.",
+    "why": "Org to watch.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-openapitools-openapi-generator",
+    "title": "OpenAPI Generator",
+    "url": "https://github.com/OpenAPITools/openapi-generator",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "OpenAPITools, ~26.8k ⭐. OpenAPI Generator allows generation of API client libraries (SDK generation), server stubs, documentation and configuration automatically given an OpenAPI Sp.. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Openapi Generator",
+        "url": "https://openapi-generator.tech"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-dgtlmoon-changedetection-io",
+    "title": "changedetection.io",
+    "url": "https://github.com/dgtlmoon/changedetection.io",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "dgtlmoon, ~35.3k ⭐. Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, resto.. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Changedetection",
+        "url": "https://changedetection.io"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-revanced-revanced-manager",
+    "title": "ReVanced Manager",
+    "url": "https://github.com/ReVanced/revanced-manager",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "ReVanced, ~30k ⭐. 💊 Application to use ReVanced on Android. GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Revanced",
+        "url": "https://revanced.app"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-it-shelter-labs-shelter-humanizer",
+    "title": "Shelter Humanizer",
+    "url": "https://github.com/IT-Shelter-Labs/Shelter-Humanizer",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "IT-Shelter-Labs, ~58 ⭐. AI-assisted text editor for Windows with local LLM support, text rewriting, style improvement and Unicode cleanup. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "T",
+        "url": "https://t.me/+ihTcvubt-_BhZTQ6"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-sudheerj-reactjs-interview-questions",
+    "title": "React Interview Questions",
+    "url": "https://github.com/sudheerj/reactjs-interview-questions",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "sudheerj, ~44.9k ⭐. List of top 500 ReactJS Interview Questions & Answers..Coding exercise questions are coming soon!!. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-vectorcraft",
+    "title": "VectorCraft",
+    "url": "https://github.com/storytold/vectorcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~10.6k ⭐. VectorCraft: An open-source, vector art tool written by scratch in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/vectorcraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-artcraft-services",
+    "title": "Artcraft Services",
+    "url": "https://github.com/storytold/artcraft-services",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~1.3k ⭐. backend, web frontend, etc.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-deckcraft",
+    "title": "DeckCraft",
+    "url": "https://github.com/storytold/deckcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~4.2k ⭐. Presentations and slide shows: an open-source, clean-room reimplementation of Microsoft PowerPoint in pure Rust. Part of the ArtCraft Crafting Apps. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/slidecraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-crafthub",
+    "title": "CraftHub",
+    "url": "https://github.com/storytold/crafthub",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~14 ⭐. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-aminedjeghri-personal-os-setup",
+    "title": "Personal OS Setup",
+    "url": "https://github.com/AmineDjeghri/personal-os-setup",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "AmineDjeghri, ~662 ⭐. An app and guide to easily configure Windows, Linux, MacOS, Google TV, Stremio, Home Assistant and more (including WSL2, GPU drivers & development tools). Im.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Personal Os Setup",
+        "url": "http://personal-os-setup.aminedjeghri.com/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-niko1221-strata",
+    "title": "Strata",
+    "url": "https://github.com/Niko1221/Strata",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Niko1221, ~32.5k ⭐. Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional imag.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-datawan-labs-pg",
+    "title": "Pg",
+    "url": "https://github.com/datawan-labs/pg/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "datawan-labs, ~793 ⭐. In Browser PostgreSQL Playground, no server, just client and pglite (postgresql wasm). MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Pg",
+        "url": "https://pg.datawan.id"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-wheresryan22-anatomy",
+    "title": "Anatomy",
+    "url": "https://github.com/wheresryan22/anatomy",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "wheresryan22, ~20.4k ⭐. An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional W.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Skills",
+        "url": "https://skills.wheresryan.sh/anatomy"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-asv02-aa-cryptossh",
+    "title": "CryptoSSH",
+    "url": "https://github.com/asv02-AA/CryptoSSH",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "asv02-AA, ~5 ⭐. Нативный SSH-клиент для Windows: Рутокен и JaCarta через PKCS#11, генерация RSA, экспорт ключей и вкладки терминала. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-ngdust-mensarium",
+    "title": "Mensarium",
+    "url": "https://github.com/NGdust/mensarium",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "NGdust, ~12 ⭐. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-wallpapermachine-wallpapermachine",
+    "title": "Wallpaper Machine",
+    "url": "https://github.com/WallpaperMachine/WallpaperMachine",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "WallpaperMachine, ~883 ⭐. Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+. GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Wallpapermachine",
+        "url": "https://www.wallpapermachine.app/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-leviidev-husk",
+    "title": "Husk",
+    "url": "https://github.com/Leviidev/Husk",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Leviidev, ~2.7k ⭐. Run Android on iOS. Natively or Emulated. GPL-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Discord",
+        "url": "https://discord.gg/xApMHWAzkh"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-wesammustafa-claude-code-everything-you-need-to-know",
+    "title": "Claude Code Everything",
+    "url": "https://github.com/wesammustafa/Claude-Code-Everything-You-Need-to-Know",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "wesammustafa, ~3.5k ⭐. Claude Code guide in three levels, Beginner to Advanced: hands-on lessons with checked exercises, every volatile fact cited to its source. Independent commun.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-the-open-engine-zeroshot",
+    "title": "ZeroShot",
+    "url": "https://github.com/the-open-engine/zeroshot",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "the-open-engine, ~2k ⭐. Open-source meta-harness for coding agents. Define your own workflows, reviewers and repair loops. zeroshot enforces the process you configure. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Zeroshot",
+        "url": "https://zeroshot.sh"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "dockset-app",
+    "title": "Dockset",
+    "url": "https://dockset.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Dockset. Mac dock tool.",
+    "why": "Desktop utility.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "pagy-co",
+    "title": "Pagy",
+    "url": "https://pagy.co/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Pagy. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "typedream-com",
+    "title": "Typedream",
+    "url": "https://typedream.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Typedream. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dorik-com",
+    "title": "Dorik",
+    "url": "https://dorik.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Dorik. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "yee-site",
+    "title": "Yee",
+    "url": "https://yee.site/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Yee. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vioraui-dedyn-io",
+    "title": "Vioraui",
+    "url": "https://www.vioraui.dedyn.io/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Vioraui. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tenor-design",
+    "title": "Tenor",
+    "url": "https://tenor.design/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Tenor. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "midcode-app",
+    "title": "Midcode",
+    "url": "https://www.midcode.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Midcode. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "isoglow-dev",
+    "title": "IsoGlow",
+    "url": "https://isoglow.dev/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "IsoGlow. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "habitkit-app",
+    "title": "HabitKit",
+    "url": "https://habitkit.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "HabitKit. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "heroicons-animated-com",
+    "title": "Heroicons Animated",
+    "url": "https://www.heroicons-animated.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Heroicons Animated. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gaiababy-app",
+    "title": "Gaia Baby",
+    "url": "https://gaiababy.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Gaia Baby. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "atlasformac-com",
+    "title": "Atlas for Mac",
+    "url": "https://atlasformac.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Atlas for Mac. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gotemail-net",
+    "title": "GotEmail",
+    "url": "https://gotemail.net/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "GotEmail. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "shotreel-app",
+    "title": "ShotReel",
+    "url": "https://shotreel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "creative",
+      "media-video"
+    ],
+    "about": "ShotReel. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "herosection-v1-athrix-me",
+    "title": "Hero Section",
+    "url": "https://herosection-v1.athrix.me/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Hero Section. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "lloydsbankinggroup-com",
+    "title": "Lloyds Banking Group",
+    "url": "https://www.lloydsbankinggroup.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Lloyds Banking Group. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kawai-text-animation-pages-dev",
+    "title": "Kawai Text Animation",
+    "url": "https://kawai-text-animation.pages.dev/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Kawai Text Animation. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-whaleyxbt-claude-motion",
+    "title": "Claude Motion",
+    "url": "https://github.com/whaleyxbt/claude-motion",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "whaleyxbt, ~658 ⭐. A motion design toolkit for coding agents. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-haidrrrry-claude-remotion-skill",
+    "title": "Claude Remotion Skill",
+    "url": "https://github.com/haidrrrry/claude-remotion-skill",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "haidrrrry, ~625 ⭐. Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Instagram",
+        "url": "https://instagram.com/haidercodes"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-199-biotechnologies-motion-dev-animations-skill",
+    "title": "Motion.dev Animations Skill",
+    "url": "https://github.com/199-biotechnologies/motion-dev-animations-skill",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "199-biotechnologies, ~208 ⭐. Claude Code skill for Motion.dev -- 120fps web animations, spring physics, scroll effects, gesture interactions. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-ashishjamarkattel-animator",
+    "title": "Animator",
+    "url": "https://github.com/ashishjamarkattel/Animator",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "ashishjamarkattel, ~275 ⭐. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-michael-bill-knotra",
+    "title": "Knotra",
+    "url": "https://github.com/michael-bill/knotra",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "michael-bill, ~9 ⭐. AI workflows you can verify, inspect and resume. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-00-evan-shattered-pixel-dungeon",
+    "title": "Shattered Pixel Dungeon",
+    "url": "https://github.com/00-Evan/shattered-pixel-dungeon",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "00-Evan, ~6.7k ⭐. Shattered Pixel Dungeon is an open-source traditional roguelike dungeon crawler with randomized levels and enemies, and hundreds of items to collect and use.. GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Shatteredpixel",
+        "url": "https://shatteredpixel.com/shatteredpd/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-abubakrchan-product-launch-motion",
+    "title": "Product Launch Motion",
+    "url": "https://github.com/AbubakrChan/product-launch-motion",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "AbubakrChan, ~351 ⭐. Claude Code skill for Dribbble-level product launch videos from code. One shape that never cuts, springs, a cursor that drives every change, beat-synced SFX,.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Launchvideos",
+        "url": "https://launchvideos.app"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-charlie947-motion-graphics-skills",
+    "title": "Motion Graphics Skills",
+    "url": "https://github.com/charlie947/motion-graphics-skills",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "charlie947, ~403 ⭐. 13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Charliehills",
+        "url": "https://charliehills.substack.com"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-howseen-ai-claude-motion-design",
+    "title": "Claude Motion Design",
+    "url": "https://github.com/howseen-ai/claude-motion-design",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "howseen-ai, ~678 ⭐. A Claude Code skill to make motion design videos in pure code: HTML + Playwright + ffmpeg. No After Effects, no Remotion license. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Howseen",
+        "url": "https://howseen.ai"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-nateherkai-hyperframes-student-kit",
+    "title": "Hyperframes Student Kit",
+    "url": "https://github.com/nateherkai/hyperframes-student-kit",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "nateherkai. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-barty-bart-motion-graphics",
+    "title": "Motion Graphics",
+    "url": "https://github.com/Barty-Bart/motion-graphics",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Barty-Bart, ~852 ⭐. Motion-graphics skills for Claude Code and Codex.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-cth9191-animate",
+    "title": "Animate",
+    "url": "https://github.com/cth9191/animate",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "cth9191, ~965 ⭐. Procedural animation in any style for Claude Code: short single-file canvas videos with story, look and storyboard check-ins. 7 built-in styles or one matche.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-remotion-dev-remotion",
+    "title": "Remotion",
+    "url": "https://github.com/remotion-dev/remotion",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "remotion-dev, ~67.3k ⭐. 🎥      Make videos programmatically with React.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Remotion",
+        "url": "https://remotion.dev"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-greensock-gsap-skills",
+    "title": "GSAP Skills",
+    "url": "https://github.com/greensock/gsap-skills",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "greensock, ~17.1k ⭐. Official AI skills for GSAP. These skills teach AI coding agents how to correctly use GSAP (GreenSock Animation Platform), including best practices, common a.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-storytold-wordcraft",
+    "title": "WordCraft",
+    "url": "https://github.com/storytold/wordcraft",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "storytold, ~16k ⭐. An open-source, clean-room reimplementation of Microsoft Word in pure Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "ArtCraft",
+        "url": "https://getartcraft.com/apps/wordcraft"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-dair-ai-ml-papers-explained",
+    "title": "ML Papers Explained",
+    "url": "https://github.com/dair-ai/ML-Papers-Explained",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "dair-ai, ~8.9k ⭐. Explanation to key concepts in ML.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "unsloth-ai-docs-new-train-your-own-decision-model--6739db",
+    "title": "Unsloth",
+    "url": "https://unsloth.ai/docs/new/train-your-own-decision-model-with-unsloth",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Unsloth. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ssp-sh-brain-data-engineering-concepts",
+    "title": "SSP Brain",
+    "url": "https://www.ssp.sh/brain/data-engineering-concepts/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "SSP Brain. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "huggingface-co-spaces-nvidia-nemotron-labs-audex",
+    "title": "spaces/nvidia/Nemotron-Labs-Audex",
+    "url": "https://huggingface.co/spaces/nvidia/Nemotron-Labs-Audex",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Hugging Face model or space.",
+    "why": "Model to try.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "recompiledgames-com",
+    "title": "Recompiled Games",
+    "url": "https://recompiledgames.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Recompiled Games. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "colab-research-google-com-github-unslothai-noteboo-48ee8a",
+    "title": "Colab",
+    "url": "https://colab.research.google.com/github/unslothai/notebooks/blob/main/nb/Qwen3_5_(4B)-Decision.ipynb",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Colab. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-michaelshimeles-glide",
+    "title": "Glide",
+    "url": "https://github.com/michaelshimeles/glide",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "michaelshimeles, ~257 ⭐. Open-source Screen Studio, built in Rust. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Glide Goshen Labs",
+        "url": "https://glide-goshen-labs.vercel.app"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "onorca-dev",
+    "title": "Onorca",
+    "url": "https://www.onorca.dev/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Onorca. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ui-spectrumhq-in-blocks-charts",
+    "title": "UI (Wensity)",
+    "url": "https://ui.spectrumhq.in/blocks/charts",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "UI (Wensity). Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "evercut-app",
+    "title": "Evercut",
+    "url": "https://evercut.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Evercut. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "athas-dev",
+    "title": "Athas",
+    "url": "https://athas.dev/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Athas. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-yjeanrenaud-yj-nearbyglasses",
+    "title": "Yj Nearbyglasses",
+    "url": "https://github.com/yjeanrenaud/yj_nearbyglasses",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "yjeanrenaud, ~2.5k ⭐. attempting to detect smart glasses nearby and warn you. AGPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "viewport-theresonance-studio",
+    "title": "Viewport",
+    "url": "https://viewport.theresonance.studio/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Viewport. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mail-cx-ru-email-generator",
+    "title": "mail.cx",
+    "url": "https://mail.cx/ru/email-generator",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "mail.cx. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "boomlify-com-ru",
+    "title": "Boomlify",
+    "url": "https://boomlify.com/ru/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Boomlify. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "toplify-app",
+    "title": "Toplify",
+    "url": "https://toplify.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Toplify. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reddit-com-r-selfhosted-comments-1nj8l4j-i-built-a-f22ae0",
+    "title": "Reddit",
+    "url": "https://www.reddit.com/r/selfhosted/comments/1nj8l4j/i_built_an_opensource_alternative_to_cluely/",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay or article: Reddit.",
+    "why": "Read and save ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "habr-com-ru-articles-1026778",
+    "title": "Habr",
+    "url": "https://habr.com/ru/articles/1026778/",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay or article: Habr.",
+    "why": "Read and save ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reddit-com-r-saas-comments-1ncsrah-i-created-an-op-4ae008",
+    "title": "Reddit",
+    "url": "https://www.reddit.com/r/SaaS/comments/1ncsrah/i_created_an_opensource_alternative_to_cluely/",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "Essay or article: Reddit.",
+    "why": "Read and save ideas.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "beui-dev-charts",
+    "title": "BeUI",
+    "url": "https://beui.dev/charts",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "BeUI. UI kit.",
+    "why": "Components and charts.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-apache-iotdb",
+    "title": "IoTDB",
+    "url": "https://github.com/apache/iotdb",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "apache, ~6.4k ⭐. Apache IoTDB. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Iotdb",
+        "url": "https://iotdb.apache.org/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "designlab-com-workshops-ai-design-systems",
+    "title": "Design Lab",
+    "url": "https://designlab.com/workshops/ai-design-systems",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Design Lab. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "abduzeedo-com-web-design-pensatori-irrazionali-dig-5d32e5",
+    "title": "Abduzeedo",
+    "url": "https://abduzeedo.com/web-design-pensatori-irrazionali-digital-atelier",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Abduzeedo. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mkdir-directory",
+    "title": "mkdir.directory",
+    "url": "https://mkdir.directory/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "mkdir.directory. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gist-github-com-dannymac180",
+    "title": "Gist",
+    "url": "https://gist.github.com/DannyMac180",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Gist. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "warmbly-com",
+    "title": "Warmbly",
+    "url": "https://warmbly.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Warmbly. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "stride-dashboard-two-vercel-app",
+    "title": "Stride Dashboard",
+    "url": "https://stride-dashboard-two.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Stride Dashboard. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "catalyst-app",
+    "title": "Catalyst",
+    "url": "https://catalyst.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Catalyst. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "deeplearning-ai-courses-claude-code-a-highly-agent-0c07a0",
+    "title": "DeepLearning.AI",
+    "url": "https://www.deeplearning.ai/courses/claude-code-a-highly-agentic-coding-assistant",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "DeepLearning.AI. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "superside-com-product-design",
+    "title": "Superside",
+    "url": "https://www.superside.com/product-design",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Superside. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "anthropic-com-claude-haiku-5-5",
+    "title": "Anthropic",
+    "url": "https://www.anthropic.com/claude-haiku-5-5",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Anthropic. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "visiata-com",
+    "title": "Visiata",
+    "url": "https://www.visiata.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Visiata. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "cloudtalk-io",
+    "title": "CloudTalk",
+    "url": "https://www.cloudtalk.io/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "CloudTalk. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "onepagelove-com-novu",
+    "title": "One Page Love",
+    "url": "https://onepagelove.com/novu",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "One Page Love. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "withnovu-com",
+    "title": "Novu",
+    "url": "https://www.withnovu.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Novu. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-masscodeio-masscode",
+    "title": "massCode",
+    "url": "https://github.com/massCodeIO/massCode",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "massCodeIO, ~7.1k ⭐. A free, open-source developer workspace. Snippets, notes, HTTP requests, calculations, and dev tools in one local-first app. AGPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Masscode",
+        "url": "https://masscode.io"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "firstindex-co",
+    "title": "First Index",
+    "url": "https://firstindex.co/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "First Index. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-features-copilot-2",
+    "title": "Copilot",
+    "url": "https://github.com/features/copilot/plans",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "features. GitHub repository.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "louis-crm-chat-vercel-app",
+    "title": "Louis CRM Chat",
+    "url": "https://louis-crm-chat.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Louis CRM Chat. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ui-design-studio",
+    "title": "Ui Design",
+    "url": "https://www.ui-design.studio/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Ui Design. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-oraios-serena",
+    "title": "Serena",
+    "url": "https://github.com/oraios/serena",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "oraios, ~30.7k ⭐. A powerful MCP toolkit for coding, providing semantic retrieval and editing capabilities  - the IDE for your agent.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Oraios",
+        "url": "https://oraios.github.io/serena"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-e2b-dev-e2b",
+    "title": "E2B",
+    "url": "https://github.com/e2b-dev/E2B",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "e2b-dev, ~14.5k ⭐. Open-source, secure environment with real-world tools for enterprise-grade agents. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Docs",
+        "url": "https://docs.e2b.dev/?utm_source=github&utm_medium=referral&utm_campaign=repo_website&utm_content=e2b"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-pytest-dev-pytest",
+    "title": "pytest",
+    "url": "https://github.com/pytest-dev/pytest",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "pytest-dev, ~14.6k ⭐. The pytest framework makes it easy to write small tests, yet scales to support complex functional testing. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Pytest",
+        "url": "https://pytest.org"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-uoaerg-wavemon",
+    "title": "wavemon",
+    "url": "https://github.com/uoaerg/wavemon",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "uoaerg, ~1.3k ⭐. wavemon is an ncurses-based monitoring application for wireless network devices on Linux. GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-swissmakers-fail2ban-ui",
+    "title": "fail2ban UI",
+    "url": "https://github.com/swissmakers/fail2ban-ui",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "swissmakers, ~389 ⭐. Security or network tooling (high level). AGPL-3.0.",
+    "why": "Reference only, not a how-to.",
+    "related": [
+      {
+        "title": "Fail2Ban Ui",
+        "url": "https://fail2ban-ui.com"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-rcourtman-pulse",
+    "title": "Pulse",
+    "url": "https://github.com/rcourtman/pulse",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "rcourtman, ~6.9k ⭐. Real-time monitoring dashboard for Proxmox VE, PBS, Docker, Kubernetes, TrueNAS and vSphere. Self-hosted, with alerts for failed backups, full disks, unhealt.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Pulserelay",
+        "url": "https://pulserelay.pro"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-samnet-dev-mtproxymax",
+    "title": "MTProxy Max",
+    "url": "https://github.com/SamNet-dev/MTProxyMax",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "SamNet-dev, ~823 ⭐. The Ultimate Telegram Proxy Manager Built on Rust. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Samnet",
+        "url": "https://www.samnet.dev/donate/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-zerebos-ghostty-config",
+    "title": "Ghostty Config",
+    "url": "https://github.com/zerebos/ghostty-config",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "zerebos, ~4.3k ⭐. A beautiful config generator for Ghostty terminal. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Ghostty",
+        "url": "http://ghostty.zerebos.com/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-dakheera47-job-ops",
+    "title": "Job Ops",
+    "url": "https://github.com/DaKheera47/job-ops",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "career"
+    ],
+    "about": "DaKheera47, ~4.1k ⭐. job-ops: DevOps principles applied to job hunting. A self-hosted pipeline to track, analyze, and assist your application process.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Jobops",
+        "url": "https://jobops.app/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-stamparm-maltrail",
+    "title": "Maltrail",
+    "url": "https://github.com/stamparm/maltrail",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "stamparm, ~8.6k ⭐. Security or network tooling (high level). MIT.",
+    "why": "Reference only, not a how-to.",
+    "related": [
+      {
+        "title": "Sekuripy",
+        "url": "https://www.sekuripy.hr/labs/maltrail/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-sobolevn-git-secret",
+    "title": "git-secret",
+    "url": "https://github.com/sobolevn/git-secret",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "sobolevn, ~4.1k ⭐. Security or network tooling (high level). MIT.",
+    "why": "Reference only, not a how-to.",
+    "related": [
+      {
+        "title": "Sobolevn",
+        "url": "https://sobolevn.me/git-secret/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-lissy93-awesome-privacy",
+    "title": "Awesome Privacy",
+    "url": "https://github.com/Lissy93/awesome-privacy",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Lissy93, ~10k ⭐. 🦄  A curated list of privacy & security-focused software and services. CC0-1.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Awesome Privacy",
+        "url": "https://awesome-privacy.xyz"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "orionbrowser-com",
+    "title": "Orion",
+    "url": "https://orionbrowser.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Orion Browser.",
+    "why": "Privacy-minded browser.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-sundowndev-phoneinfoga",
+    "title": "PhoneInfoga",
+    "url": "https://github.com/sundowndev/phoneinfoga",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "sundowndev, ~18.3k ⭐. Security or network tooling (high level). GPL-3.0.",
+    "why": "Reference only, not a how-to.",
+    "related": [
+      {
+        "title": "Sundowndev",
+        "url": "https://sundowndev.github.io/phoneinfoga/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-komi-store-komi-store",
+    "title": "Komi Store",
+    "url": "https://github.com/komi-store/komi-store",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "komi-store, ~19.8k ⭐. 🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo , browse, discover, and install apps with one click. Formerly GitHub S.. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Komistore",
+        "url": "https://www.komistore.app"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-ahmadawais-chartli",
+    "title": "Chartli",
+    "url": "https://github.com/ahmadawais/chartli",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "ahmadawais, ~807 ⭐. CLI that turns plain numbers into terminal charts. ascii, spark, bars, columns, heatmap, unicode, braille, svg.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "@MrAhmadAwais on X",
+        "url": "https://x.com/MrAhmadAwais"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "finalroundai-com",
+    "title": "Final Round AI",
+    "url": "https://www.finalroundai.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Final Round AI. Interview prep.",
+    "why": "Job interview AI.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-trycua-cua",
+    "title": "CUA",
+    "url": "https://github.com/trycua/cua",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "trycua, ~30.9k ⭐. Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Cua",
+        "url": "https://cua.ai"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-wention-beautifulsoup4",
+    "title": "BeautifulSoup4",
+    "url": "https://github.com/wention/BeautifulSoup4",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "wention, ~228 ⭐. git mirror for Beautiful Soup 4.3.2.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-gocolly-colly",
+    "title": "Colly",
+    "url": "https://github.com/gocolly/colly",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "gocolly, ~25.6k ⭐. Elegant Scraper and Crawler Framework for Golang. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Go Colly",
+        "url": "https://go-colly.org/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-adbar-trafilatura",
+    "title": "trafilatura",
+    "url": "https://github.com/adbar/trafilatura",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "adbar, ~7k ⭐. Python & Command-line tool to gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Trafilatura",
+        "url": "https://trafilatura.readthedocs.io"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-andythefactory-newspaper4k",
+    "title": "newspaper4k",
+    "url": "https://github.com/AndyTheFactory/newspaper4k",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "AndyTheFactory, ~1.2k ⭐. 📰 Newspaper4k a fork of the beloved Newspaper3k. Extraction of articles, titles, and metadata from news websites. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Newspaper4K",
+        "url": "https://newspaper4k.readthedocs.io/en/latest/index.html"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gr8r-sticker-studio-vercel-app",
+    "title": "GR8R Sticker Studio",
+    "url": "https://gr8r-sticker-studio.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "GR8R Sticker Studio. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kobra-systems-components-toast",
+    "title": "Kobra",
+    "url": "https://kobra.systems/components/toast",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Kobra. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gofound-app",
+    "title": "GoFound",
+    "url": "https://gofound.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "GoFound. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "louis-slate-ai-folder-vercel-app",
+    "title": "Louis Slate AI",
+    "url": "https://louis-slate-ai-folder.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Louis Slate AI. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "avici-money",
+    "title": "Avici",
+    "url": "https://avici.money/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Avici. Markets or payments note.",
+    "why": "Fintech context.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "louis-unpaid-invoice-vercel-app",
+    "title": "Louis Unpaid Invoice",
+    "url": "https://louis-unpaid-invoice.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Louis Unpaid Invoice. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "accrue-framer-ai",
+    "title": "Accrue",
+    "url": "https://accrue.framer.ai/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Accrue. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "royallib-com-author-talmud-html",
+    "title": "RoyalLib",
+    "url": "https://royallib.com/author/talmud.html",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "RoyalLib. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "samsara-design",
+    "title": "Samsara",
+    "url": "https://samsara.design/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Samsara. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-nasa-jpl-open-source-rover",
+    "title": "Open Source Rover",
+    "url": "https://github.com/nasa-jpl/open-source-rover",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "nasa-jpl, ~9.7k ⭐. A build-it-yourself, 6-wheel rover based on the rovers on Mars!. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Open Source Rover",
+        "url": "https://open-source-rover.readthedocs.io"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-martin-olivier-airgorah",
+    "title": "Airgorah",
+    "url": "https://github.com/martin-olivier/airgorah",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "martin-olivier, ~4.8k ⭐. Security or network tooling (high level). MIT.",
+    "why": "Reference only, not a how-to.",
+    "related": [
+      {
+        "title": "Crates",
+        "url": "https://crates.io/crates/airgorah"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "antseed-com",
+    "title": "Antseed",
+    "url": "https://antseed.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Antseed. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "fluidfunctionalism-com-docs-combobox",
+    "title": "Fluid Functionalism",
+    "url": "https://www.fluidfunctionalism.com/docs/combobox?preset=bb8G",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Fluid Functionalism. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reverseui-com",
+    "title": "Reverse UI",
+    "url": "https://reverseui.com/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Reverse UI. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "orelin-app",
+    "title": "Orelin",
+    "url": "https://orelin.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Orelin. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "careem-com",
+    "title": "Careem",
+    "url": "https://www.careem.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Careem. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-alejandr0bujan-status-2107726966304690416",
+    "title": "@alejandr0bujan on X",
+    "url": "https://x.com/alejandr0bujan/status/2107726966304690416",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @alejandr0bujan on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-see-sol-lab-deepseekgui",
+    "title": "DeepSeek GUI",
+    "url": "https://github.com/See-Sol-Lab/DeepSeekGUI",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "See-Sol-Lab, ~271 ⭐. 基于 DeepSeek Harness（DSH）的稳定桌面端，集成Git、内置浏览器与记忆功能 | DeepSeek Harness desktop GUI with local workspaces, Git, browser and memory.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Ailover Atlas",
+        "url": "https://www.ailover-atlas.com/deepseekgui/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-apus-ai-lab-fast-browser-use",
+    "title": "Fast Browser Use",
+    "url": "https://github.com/APUS-AI-Lab/fast-browser-use",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "APUS-AI-Lab, ~235 ⭐. A fast browser-use skill powered by local LLMs via single-token reflexes. Fast, local-first, zero hallucinations. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-yinsongxu-llm2jev",
+    "title": "LLM2Jev",
+    "url": "https://github.com/Yinsongxu/LLM2Jev",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "Yinsongxu, ~462 ⭐. Turn local language models into Jev-style structured decision models. Get results from text and images with prefill alone,no token-by-token decoding required. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-rizzo-ai-academy-rizzo-flow",
+    "title": "Rizzo Flow",
+    "url": "https://github.com/Rizzo-AI-Academy/rizzo-flow",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Rizzo-AI-Academy, ~933 ⭐. The open, local take on Jev: typed decisions from an LLM, without generating a single token. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Rizzo Ai Academy",
+        "url": "https://rizzo-ai-academy.github.io/rizzo-flow/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "roundcut-svorobovich-com",
+    "title": "Roundcut",
+    "url": "https://roundcut.svorobovich.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Roundcut. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uxdesign-cc-jev-how-to-use-it-for-better-faster-an-1558c2",
+    "title": "Jev how to use it for better faster and cheaper user decisions in ux",
+    "url": "https://uxdesign.cc/jev-how-to-use-it-for-better-faster-and-cheaper-user-decisions-in-ux-0e9907d2b6f7",
+    "group": "essays",
+    "section": "Essays",
+    "types": [
+      "essay"
+    ],
+    "about": "UX Collective essay.",
+    "why": "Design essay.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gr8r-studio-vercel-app",
+    "title": "GR8R Studio",
+    "url": "https://gr8r-studio.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "GR8R Studio. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-rightclcksaveas-status-2107553330033836274",
+    "title": "@rightclcksaveas on X",
+    "url": "https://x.com/rightclcksaveas/status/2107553330033836274",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @rightclcksaveas on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-withanimationui-status-2107359197511692380",
+    "title": "@withAnimationUI on X",
+    "url": "https://x.com/withAnimationUI/status/2107359197511692380",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @withAnimationUI on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tengilemalamala-com",
+    "title": "Tengi",
+    "url": "https://tengilemalamala.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Tengi. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "animateicons-in",
+    "title": "Animate Icons",
+    "url": "https://animateicons.in/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Animate Icons. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-pymodel-react-frontend-skills",
+    "title": "React Frontend Skills",
+    "url": "https://github.com/PyModel/react-frontend-skills",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "PyModel, ~39 ⭐. Production-grade AI agent skills for React 19, Next.js 16, TypeScript 7, testing, data, UI, and frontend architecture,ready for Codex, Claude Code, Cursor, P.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Npmjs",
+        "url": "https://www.npmjs.com/package/@pymodel/react-frontend-skills"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "shi-ui-vercel-app",
+    "title": "Shi UI",
+    "url": "https://shi-ui.vercel.app/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Shi UI. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-joshuaswarren-omarchy-apple-dev",
+    "title": "Omarchy Apple Dev",
+    "url": "https://github.com/joshuaswarren/omarchy-apple-dev",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "joshuaswarren, ~1.7k ⭐. Build and deploy iOS SwiftUI apps from Omarchy Linux on any PC (x86_64 or Apple Silicon), no Xcode required. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-trycua-status-2107152124891246978",
+    "title": "@trycua on X",
+    "url": "https://x.com/trycua/status/2107152124891246978",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @trycua on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-vvarrdi-status-2107399482862391586",
+    "title": "@vvarrdi on X",
+    "url": "https://x.com/vvarrdi/status/2107399482862391586",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @vvarrdi on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "events-zoom-us-ev-avuflspmaworr-v7tbqugoql9yh8nwnf-50794c",
+    "title": "Zoom event",
+    "url": "https://events.zoom.us/ev/AvuFlSPmaWorr-v7TbqUGoQL9Yh8nwnFzivWedkJ4WP2zWXhTxQA~AhUfeaxaATRew-aLcBZJ2veX5SmudXQiyAULZup11T9uAxJAQ4Ju8X2MMg",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Zoom event. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-asheshgoplani-agent-deck",
+    "title": "Agent Deck",
+    "url": "https://github.com/asheshgoplani/agent-deck",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "asheshgoplani, ~1.2k ⭐. Terminal session manager for AI coding agents. One TUI for Claude, Gemini, OpenCode, Codex, and more. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Discord",
+        "url": "https://discord.gg/e4xSs6NBN8"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-nykooi1-vibe-wise",
+    "title": "Vibe Wise",
+    "url": "https://github.com/nykooi1/vibe-wise",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "nykooi1, ~3.9k ⭐. A Claude Code / Codex plugin that helps you learn how to build while AI writes the code. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-boringcomputers-goshen-email",
+    "title": "Goshen Email",
+    "url": "https://github.com/boringcomputers/goshen-email",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "boringcomputers, ~177 ⭐. Email for AI agents, hosted on Cloudflare. Inboxes with an HTTP API, MCP server, SDKs, and a dashboard.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Goshen Email",
+        "url": "https://goshenemail.com/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "genocide-live",
+    "title": "genocide.live",
+    "url": "https://genocide.live/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "genocide.live. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "design-how-systems",
+    "title": "Design.how",
+    "url": "https://design.how/systems",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Design.how. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-nomandsign-status-2107549888829690277",
+    "title": "@Nomandsign on X",
+    "url": "https://x.com/Nomandsign/status/2107549888829690277",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @Nomandsign on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "aicoder-com-news-news-20261006-vals-opus-5-5-agent-6e16f3",
+    "title": "AICoder news",
+    "url": "https://aicoder.com/news/news-20261006-vals-opus-5-5-agents-room-temp-compensated-magnets",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "AICoder news. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-qlabs-eng-dust",
+    "title": "Dust",
+    "url": "https://github.com/qlabs-eng/dust",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "qlabs-eng, ~266 ⭐. Pretraining Transformers Without Backpropagation. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-uber-adr",
+    "title": "ADR",
+    "url": "https://github.com/uber/ADR",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "uber, ~2.1k ⭐. ADR secures enterprise AI agents through observability, security benchmarking, and threat detection. Deployed at Uber. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Arxiv",
+        "url": "https://arxiv.org/abs/2605.17380"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "terms-so",
+    "title": "Terms.so",
+    "url": "https://terms.so/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Terms.so. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-zafarlab-status-2107452588262379557",
+    "title": "@zafarlab on X",
+    "url": "https://x.com/zafarlab/status/2107452588262379557",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @zafarlab on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "shortap-app",
+    "title": "Shortap",
+    "url": "https://shortap.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Shortap. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "barvian-me-react-exit-animations",
+    "title": "Barvian",
+    "url": "https://barvian.me/react-exit-animations",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Barvian. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "treg-to-people-search",
+    "title": "Treg",
+    "url": "https://treg.to/people-search",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Treg. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "logotouse-com",
+    "title": "Logo to Use",
+    "url": "https://logotouse.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Logo to Use. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "fontinlogo-com",
+    "title": "Font in Logo",
+    "url": "https://www.fontinlogo.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Font in Logo. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "wedoflow-com",
+    "title": "We Do Flow",
+    "url": "https://www.wedoflow.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "We Do Flow. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "limestud-io",
+    "title": "Lime Studio",
+    "url": "https://www.limestud.io/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Lime Studio. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "logoforge-terravidhal-me",
+    "title": "Logo Forge",
+    "url": "https://logoforge.terravidhal.me/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Logo Forge. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "shoogle-dev-directory",
+    "title": "Shoogle",
+    "url": "https://shoogle.dev/directory",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Shoogle. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "invideo-io-news-introducing-invideo-mcp",
+    "title": "InVideo",
+    "url": "https://invideo.io/news/introducing-invideo-mcp/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "InVideo. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "beamng-drive",
+    "title": "BeamNG.drive",
+    "url": "https://beamng.drive/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "BeamNG.drive. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "coursera-org-learn-google-ai-for-app-deployment",
+    "title": "Coursera",
+    "url": "https://www.coursera.org/learn/google-ai-for-app-deployment",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Coursera. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "search-google-com-search-console-achievements",
+    "title": "Search Console",
+    "url": "https://search.google.com/search-console/achievements",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Search Console. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-shedsgns-status-2107377850928218127",
+    "title": "@shedsgns on X",
+    "url": "https://x.com/shedsgns/status/2107377850928218127",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @shedsgns on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "notebook-google-com",
+    "title": "Google Notebook",
+    "url": "https://notebook.google.com/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Google Notebook. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-joshpuckett-status-2107175379903594714",
+    "title": "@joshpuckett on X",
+    "url": "https://x.com/joshpuckett/status/2107175379903594714",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @joshpuckett on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-sucodeee-status-2106836743257542853",
+    "title": "@sucodeee on X",
+    "url": "https://x.com/sucodeee/status/2106836743257542853",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @sucodeee on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-neilsonnn-image-blaster",
+    "title": "Image Blaster",
+    "url": "https://github.com/neilsonnn/image-blaster",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "neilsonnn, ~12k ⭐. An image-to-world skillset for Claude. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "iso-cities-vercel-app",
+    "title": "Iso Cities",
+    "url": "https://iso-cities.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Iso Cities. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "nexo-com-blog",
+    "title": "Nexo",
+    "url": "https://nexo.com/blog",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Nexo. Markets or payments note.",
+    "why": "Fintech context.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ui-design-studio-post-2104918632077922496",
+    "title": "Ui Design",
+    "url": "https://www.ui-design.studio/post/2104918632077922496",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Ui Design. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "deepgram-com-product-text-to-speech-flux",
+    "title": "Deepgram",
+    "url": "https://deepgram.com/product/text-to-speech/flux",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Deepgram. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "budarina-design-links",
+    "title": "Budarina",
+    "url": "https://budarina.design/links",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Budarina. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "whimsical-com-hidden-vs-disabled-vs-read-only-deci-84a96b",
+    "title": "Whimsical",
+    "url": "https://whimsical.com/hidden-vs-disabled-vs-read-only-decision-tree-UU4wCANFraCEiArcjdVZoB",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Whimsical. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "hellobonsai-com-partners",
+    "title": "Hello Bonsai",
+    "url": "https://www.hellobonsai.com/partners",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Hello Bonsai. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "heypcb-ai-explore",
+    "title": "HeyPCB",
+    "url": "https://heypcb.ai/explore",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "HeyPCB. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mrkr-app",
+    "title": "Mrkr",
+    "url": "https://mrkr.app/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Mrkr. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mobbin-com-apps-google-health-fitbit-ios-246f183d--e6dfc0",
+    "title": "Mobbin / Google Health Fitbit Ios",
+    "url": "https://mobbin.com/apps/google-health-fitbit-ios-246f183d-08a2-45d6-a83c-11f4209febc7/75eeccf2-8f73-4508-b79f-f5e827c4ffad/screens",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Mobbin screen reference.",
+    "why": "Mobile UI patterns.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mobbin-com-apps-copilot-ios-166bc40a-0fb1-47c5-bdd-881762",
+    "title": "Mobbin / Copilot Ios",
+    "url": "https://mobbin.com/apps/copilot-ios-166bc40a-0fb1-47c5-bdd5-6cc642c56f2a/91c57122-173b-52b5-9a0b-6df845b6d1c1/screens",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Mobbin screen reference.",
+    "why": "Mobile UI patterns.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mobbin-com-apps-waymo-ios-028a65c1-23a8-4fe1-bcf0--11db46",
+    "title": "Mobbin / Waymo Ios",
+    "url": "https://mobbin.com/apps/waymo-ios-028a65c1-23a8-4fe1-bcf0-aab15ced5842/dc7cedc4-3442-452c-a4ac-e0181cdac9fd/screens",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Mobbin screen reference.",
+    "why": "Mobile UI patterns.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ikonik-modulify-ai",
+    "title": "Ikonik",
+    "url": "https://ikonik.modulify.ai/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Ikonik. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "closeit-fast",
+    "title": "Close It",
+    "url": "https://closeit.fast/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Close It. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "producthunt-com-products-databox",
+    "title": "Product Hunt",
+    "url": "https://www.producthunt.com/products/databox",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Product Hunt. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "sent-dm",
+    "title": "Sent",
+    "url": "https://www.sent.dm/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Sent. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "producthunt-com-products-vitals-3",
+    "title": "Product Hunt",
+    "url": "https://www.producthunt.com/products/vitals-3",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Product Hunt. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-davidvisuals",
+    "title": "Dribbble / DavidVisuals",
+    "url": "https://dribbble.com/DavidVisuals",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / DavidVisuals.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "bestaibuilder-website",
+    "title": "Best AI Builder",
+    "url": "https://bestaibuilder.website/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Best AI Builder. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "producthunt-com-products-cybedefend",
+    "title": "Product Hunt",
+    "url": "https://www.producthunt.com/products/cybedefend",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Product Hunt. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-sannsunny96",
+    "title": "Dribbble / sannsunny96",
+    "url": "https://dribbble.com/sannsunny96",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / sannsunny96.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-omer-assa-status-2106758938926391416",
+    "title": "@omer_assa on X",
+    "url": "https://x.com/omer_assa/status/2106758938926391416",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @omer_assa on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-satyamvizually-status-2106980720686358593",
+    "title": "@satyamvizually on X",
+    "url": "https://x.com/satyamvizually/status/2106980720686358593",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @satyamvizually on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-itshassco-status-2106761271282737292",
+    "title": "@itshassco on X",
+    "url": "https://x.com/itshassco/status/2106761271282737292",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @itshassco on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-reui-io-status-2107024171234361355",
+    "title": "@reui_io on X",
+    "url": "https://x.com/reui_io/status/2107024171234361355",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @reui_io on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-houdayfadesign-status-2107000129391915359",
+    "title": "@HoudayfaDesign on X",
+    "url": "https://x.com/HoudayfaDesign/status/2107000129391915359",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @HoudayfaDesign on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-himanshubuildss-status-2106411655055974640",
+    "title": "@himanshubuildss on X",
+    "url": "https://x.com/himanshubuildss/status/2106411655055974640",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @himanshubuildss on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "defocus-me",
+    "title": "Defocus",
+    "url": "https://defocus.me/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Defocus. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "lexingtonthemes-com-templates-navy",
+    "title": "Lexington Themes",
+    "url": "https://lexingtonthemes.com/templates/navy",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Lexington Themes. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-steam-headless-docker-steam-headless",
+    "title": "Steam Headless",
+    "url": "https://github.com/Steam-Headless/docker-steam-headless",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Steam-Headless, ~5k ⭐. A Headless Steam Docker image supporting NVIDIA GPU and accessible via Web UI. GPL-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-utkarshdalal-gamenative",
+    "title": "GameNative",
+    "url": "https://github.com/utkarshdalal/GameNative",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "utkarshdalal, ~11.5k ⭐. Native PC gaming with Steam, Epic, GOG and Amazon integrations on Android. GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Gamenative",
+        "url": "https://gamenative.app"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-aipexstudio-aipex",
+    "title": "AIPex",
+    "url": "https://github.com/AIPexStudio/AIPex",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "AIPexStudio, ~1.3k ⭐. AIPex: AI browser automation assistant, no migration and privacy first. Alternative to Manus Browser Operator、 Claude Chrome and Agent Browser. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Claudechrome",
+        "url": "https://claudechrome.com"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "unfocus-jonasleupe-com",
+    "title": "Unfocus",
+    "url": "https://unfocus.jonasleupe.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Unfocus. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-jcodesmore-ai-website-cloner-template",
+    "title": "AI Website Cloner Template",
+    "url": "https://github.com/JCodesMore/ai-website-cloner-template",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "JCodesMore, ~37.4k ⭐. Clone any website with one command using AI coding agents. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Dsc",
+        "url": "https://dsc.gg/jcodesmore"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "ui-wensity-com",
+    "title": "UI (Wensity)",
+    "url": "https://ui.wensity.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "UI (Wensity). Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "ui-devigner-cc",
+    "title": "UI (Wensity)",
+    "url": "https://ui.devigner.cc/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "UI (Wensity). Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-aaronmahlke-status-2106673788901359764",
+    "title": "@aaronmahlke on X",
+    "url": "https://x.com/aaronmahlke/status/2106673788901359764",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @aaronmahlke on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-vvarrdi-status-2106674469658108379",
+    "title": "@vvarrdi on X",
+    "url": "https://x.com/vvarrdi/status/2106674469658108379",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @vvarrdi on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-basit-designs-status-2102067269165592945",
+    "title": "@basit_designs on X",
+    "url": "https://x.com/basit_designs/status/2102067269165592945",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @basit_designs on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-sterlynavneet-status-2106459274251743455",
+    "title": "@sterlynavneet on X",
+    "url": "https://x.com/sterlynavneet/status/2106459274251743455",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @sterlynavneet on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-rainmaker1973-status-2106870729400545595",
+    "title": "@Rainmaker1973 on X",
+    "url": "https://x.com/Rainmaker1973/status/2106870729400545595",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @Rainmaker1973 on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "orbit-agent-workspace-vercel-app",
+    "title": "Orbit Agent Workspace",
+    "url": "https://orbit-agent-workspace.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Orbit Agent Workspace. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "skyos-computer",
+    "title": "SkyOS",
+    "url": "https://www.skyos.computer/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "SkyOS. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "coliss-com-wp-content-cache-all-articles-build-web-686af9",
+    "title": "Coliss",
+    "url": "https://coliss.com/wp-content/cache/all/articles/build-websites/operation/work/7-adobe-apps-open-sourced.html/index.html",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Coliss. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-mak5er-aircard",
+    "title": "AirCard",
+    "url": "https://github.com/Mak5er/AirCard",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "Mak5er, ~6.9k ⭐. Apple Wallet Card Skinner for iOS 18+ (No Jailbreak Required). MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "AirCard v1.2.6",
+        "url": "https://github.com/Mak5er/AirCard/releases/tag/v1.2.6"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-opencloudgaming-opennow",
+    "title": "OpenNOW",
+    "url": "https://github.com/OpenCloudGaming/OpenNOW",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "OpenCloudGaming, ~3.5k ⭐. Custom GeForce Now Client Named OpenNOW. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-magnitudedev-magnitude",
+    "title": "Magnitude",
+    "url": "https://github.com/magnitudedev/magnitude",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "magnitudedev, ~7.3k ⭐. Open source inference engine that tunes its kernels on your hardware to find the fastest way to run each model. 2x faster than Ollama. Works on Apple Silicon.. Apache-2.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Magnitude",
+        "url": "https://magnitude.dev"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-kargulstudio-sales-crm",
+    "title": "Sales CRM",
+    "url": "https://github.com/kargulstudio/sales-crm",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "kargulstudio, ~1.8k ⭐. GitHub repository. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-browser-act-skills",
+    "title": "Skills",
+    "url": "https://github.com/browser-act/skills",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "browser-act, ~6.3k ⭐. Browser automation CLI built for AI agents. Break through anti-bot walls, hand off to humans across platforms when stuck. Parallel multi-task execution, inde.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Browseract",
+        "url": "https://www.browseract.com/?co-from=github"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-agents365-ai-drawio-skill",
+    "title": "Draw.io Skill",
+    "url": "https://github.com/Agents365-ai/drawio-skill",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "dev"
+    ],
+    "about": "Agents365-ai, ~10.4k ⭐. Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture.. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Agents365 Ai",
+        "url": "https://agents365-ai.github.io/drawio-skill/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "gh-inteliwear-sidepulse",
+    "title": "Sidepulse",
+    "url": "https://github.com/inteliwear/sidepulse",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "dev"
+    ],
+    "about": "inteliwear, ~257 ⭐. CLI for SidePulse. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kevdu-co",
+    "title": "Kevdu",
+    "url": "https://www.kevdu.co/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Kevdu. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "bidyut-cc",
+    "title": "Bidyut",
+    "url": "https://bidyut.cc/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Bidyut. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mtioon-com",
+    "title": "Mtiioon",
+    "url": "https://mtioon.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Mtiioon. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "helumi-app",
+    "title": "Helumi",
+    "url": "https://www.helumi.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Helumi. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "noahelhadedy-com-resources-premium-resume-templates",
+    "title": "Noah Elhadedy resumes",
+    "url": "https://noahelhadedy.com/resources/premium-resume-templates",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Noah Elhadedy resumes. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "moss-type-vercel-app",
+    "title": "Moss Type",
+    "url": "https://moss-type.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Moss Type. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "type-garden-vercel-app",
+    "title": "Type Garden",
+    "url": "https://type-garden.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Type Garden. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "amicro-dev-mono-charts",
+    "title": "Amicro",
+    "url": "https://amicro.dev/mono-charts",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Amicro. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "c17-ai",
+    "title": "C17",
+    "url": "https://c17.ai/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "C17. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "amicro-dev",
+    "title": "Amicro",
+    "url": "https://amicro.dev/",
+    "group": "ui-code",
+    "section": "UI Code",
+    "types": [
+      "design-ui",
+      "dev"
+    ],
+    "about": "Amicro. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "casp-ac-reports-intelligence-explosion",
+    "title": "CASP report",
+    "url": "https://casp.ac/reports/intelligence-explosion",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "CASP report. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "wix-com-symphony",
+    "title": "Wix",
+    "url": "https://www.wix.com/symphony",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Wix. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "kuuhugu-github-io-slothmon",
+    "title": "SlothMon",
+    "url": "https://kuuhugu.github.io/SlothMon/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "SlothMon. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "darlingdesign-pro",
+    "title": "Darling Design",
+    "url": "https://darlingdesign.pro/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Darling Design. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "notipe-tech",
+    "title": "Notipe",
+    "url": "https://notipe.tech/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Notipe. Product site.",
+    "why": "Privacy-related product.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "boosty-to-notipe",
+    "title": "Boosty / Notipe",
+    "url": "https://boosty.to/notipe",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Boosty / Notipe. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vantaui-com",
+    "title": "Vanta UI",
+    "url": "https://www.vantaui.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Vanta UI. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vibrant-design",
+    "title": "Vibrant",
+    "url": "https://vibrant.design/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Vibrant. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "lab-anishfn-ink",
+    "title": "Anish Lab",
+    "url": "https://lab.anishfn.ink/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Anish Lab. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "treatments-gallery",
+    "title": "Treatments Gallery",
+    "url": "https://treatments.gallery/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Treatments Gallery. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "maximeheckel-com",
+    "title": "Maxime Heckel",
+    "url": "https://maximeheckel.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Maxime Heckel. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tympanus-net-codrops-2026-10-07-isle-thorne-collec-b91c13",
+    "title": "Codrops",
+    "url": "https://tympanus.net/codrops/2026/10/07/isle-thorne-collective-astro-template/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Codrops. Web design techniques and demos.",
+    "why": "Front-end inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "tailark-com-pages-quartz-libre",
+    "title": "Tailark",
+    "url": "https://tailark.com/pages/quartz/libre",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Tailark. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "imdaryl-com",
+    "title": "imdaryl",
+    "url": "https://imdaryl.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "imdaryl. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "opsloop-dashboard-vercel-app",
+    "title": "Opsloop Dashboard",
+    "url": "https://opsloop-dashboard.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Opsloop Dashboard. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "openui-com",
+    "title": "OpenUI",
+    "url": "https://www.openui.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "OpenUI. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dodoteam-ru",
+    "title": "Dodo Team",
+    "url": "https://dodoteam.ru/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Dodo Team. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "framer-com-marketplace-components",
+    "title": "Framer",
+    "url": "https://www.framer.com/marketplace/components/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Framer. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-dominikt",
+    "title": "Dribbble / dominikt",
+    "url": "https://dribbble.com/dominikt",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / dominikt.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-iraklilolashvili",
+    "title": "Dribbble / IrakliLolashvili",
+    "url": "https://dribbble.com/IrakliLolashvili",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / IrakliLolashvili.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-uixfahad",
+    "title": "Dribbble / uixfahad",
+    "url": "https://dribbble.com/uixfahad",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / uixfahad.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-raafig",
+    "title": "Dribbble / raafig",
+    "url": "https://dribbble.com/raafig",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / raafig.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-juliettelagache",
+    "title": "Dribbble / juliettelagache",
+    "url": "https://dribbble.com/juliettelagache",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / juliettelagache.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-attio",
+    "title": "Dribbble / attio",
+    "url": "https://dribbble.com/attio",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / attio.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-jack-ux-ui-design",
+    "title": "Dribbble / jack-ux-ui-design",
+    "url": "https://dribbble.com/jack-ux-ui-design",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / jack-ux-ui-design.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-dtailstudio",
+    "title": "Dribbble / Dtailstudio",
+    "url": "https://dribbble.com/Dtailstudio",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / Dtailstudio.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-nicolvsmvrx",
+    "title": "Dribbble / nicolvsmvrx",
+    "url": "https://dribbble.com/nicolvsmvrx",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / nicolvsmvrx.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dribbble-com-lepshey",
+    "title": "Dribbble / lepshey",
+    "url": "https://dribbble.com/lepshey",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Dribbble: Dribbble / lepshey.",
+    "why": "UI inspiration.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "reddit-com-r-claudeai-comments-1sd2f37-i-built-an--2bc13a",
+    "title": "Reddit",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1sd2f37/i_built_an_ai_job_search_system_with_claude_code/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "career"
+    ],
+    "about": "Reddit. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-elijah-semyonov-duolikeanimation",
+    "title": "Duo Like Animation",
+    "url": "https://github.com/elijah-semyonov/DuoLikeAnimation",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "creative"
+    ],
+    "about": "elijah-semyonov, ~158 ⭐. GitHub repository. MIT.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Iphone Duo Tawny",
+        "url": "https://iphone-duo-tawny.vercel.app/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "duo-fold-studio-vercel-app",
+    "title": "Duo Fold Studio",
+    "url": "https://duo-fold-studio.vercel.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "creative"
+    ],
+    "about": "Duo Fold Studio mockups.",
+    "why": "Fold device mockups.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "trybendy-app",
+    "title": "Bendy",
+    "url": "https://trybendy.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "creative"
+    ],
+    "about": "Bendy. Foldable / duo mockups.",
+    "why": "Device mockup experiments.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "benitez-jp-experiments-duo",
+    "title": "Benitez",
+    "url": "https://benitez.jp/experiments/duo",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "creative"
+    ],
+    "about": "Benitez. Device mockup.",
+    "why": "Mockup reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "vc-ru-crypto-2937939-bybit-blokiruet-akkaunty-ross-d30f46",
+    "title": "vc.ru",
+    "url": "https://vc.ru/crypto/2937939-bybit-blokiruet-akkaunty-rossiyan-iz-za-sanktsionnykh-tranzaktsiy",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "vc.ru. Markets or payments note.",
+    "why": "Fintech context.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "habr-com-ru-articles-959514",
+    "title": "Habr",
+    "url": "https://habr.com/ru/articles/959514/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Habr. Markets or payments note.",
+    "why": "Fintech context.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "alexantonyuk-site",
+    "title": "Alex Antonyuk",
+    "url": "https://alexantonyuk.site/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Alex Antonyuk. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "annashabanova-tilda-ws-wildberries",
+    "title": "Annashabanova",
+    "url": "https://annashabanova.tilda.ws/wildberries",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Annashabanova. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "docs-hifi-com",
+    "title": "Docs",
+    "url": "https://docs.hifi.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "HiFi docs. Crypto and fiat infrastructure.",
+    "why": "Payments rails reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "docs-lightspark-com",
+    "title": "Docs",
+    "url": "https://docs.lightspark.com/",
+    "group": "fintech",
+    "section": "Fintech",
+    "types": [
+      "fintech"
+    ],
+    "about": "Lightspark docs. Crypto and fiat.",
+    "why": "Lightning / payments docs.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "icloud-com-settings",
+    "title": "iCloud",
+    "url": "https://www.icloud.com/settings/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "iCloud. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "apps-apple-com-us-app-testflight-id899247664",
+    "title": "TestFlight",
+    "url": "https://apps.apple.com/us/app/testflight/id899247664",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "TestFlight. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "account-apple-com-account-manage-section-payment",
+    "title": "Apple Account",
+    "url": "https://account.apple.com/account/manage/section/payment",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Apple Account. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "developer-apple-com-download",
+    "title": "Apple Developer",
+    "url": "https://developer.apple.com/download/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Apple Developer. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "developer-apple-com-swift-playground",
+    "title": "Apple Developer",
+    "url": "https://developer.apple.com/swift-playground/",
+    "group": "tools",
+    "section": "Tools",
+    "types": [
+      "product"
+    ],
+    "about": "Apple Developer. Tool or ops link.",
+    "why": "Bookmark for later.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "mobbin-com-apps-apple-music-web-a579a953-80de-4465-599751",
+    "title": "Mobbin / Apple Music Web",
+    "url": "https://mobbin.com/apps/apple-music-web-a579a953-80de-4465-a2a6-99248e5c0e4f/b4378d66-a019-5876-aac6-85e67834d54f/screens",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui",
+      "reference"
+    ],
+    "about": "Mobbin screen reference.",
+    "why": "Mobile UI patterns.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-sonorahq-gpui",
+    "title": "Gpui",
+    "url": "https://github.com/sonorahq/gpui",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "sonorahq, ~52 ⭐. GPUI fork with layer filters: optional blur, backdrop blur and edge masks.",
+    "why": "Open source to try or fork.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "gh-sonorahq-sonora",
+    "title": "Sonora",
+    "url": "https://github.com/sonorahq/sonora",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "sonorahq, ~2.3k ⭐. A native music streaming client, built with Rust and GPUI. GPL-3.0.",
+    "why": "Open source to try or fork.",
+    "related": [
+      {
+        "title": "Sonorahq",
+        "url": "https://sonorahq.org/"
+      }
+    ],
+    "image": null
+  },
+  {
+    "id": "notchy-dev",
+    "title": "Notchy",
+    "url": "https://notchy.dev/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Notchy. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "uisfx-com",
+    "title": "UI SFX",
+    "url": "https://uisfx.com/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "UI SFX. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "x-com-jaywcjlove-status-2099056639362097408",
+    "title": "@jaywcjlove on X",
+    "url": "https://x.com/jaywcjlove/status/2099056639362097408",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Post on X: @jaywcjlove on X.",
+    "why": "Design or product signal.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "voicestudio-sh",
+    "title": "Voice Studio",
+    "url": "https://voicestudio.sh/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Voice Studio. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "myplastic-app",
+    "title": "My Plastic",
+    "url": "https://myplastic.app/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "My Plastic. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "spotifast-rocks",
+    "title": "Spotifast",
+    "url": "https://spotifast.rocks/",
+    "group": "design",
+    "section": "Design & product",
+    "types": [
+      "design-ui"
+    ],
+    "about": "Spotifast. Saved from the shelf batch.",
+    "why": "Open and evaluate.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "app-flora-ai-projects",
+    "title": "App",
+    "url": "https://app.flora.ai/projects",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "App. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "happenstance-ai-chat",
+    "title": "Happenstance",
+    "url": "https://happenstance.ai/chat",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Happenstance. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "solid-tech",
+    "title": "Solid",
+    "url": "https://solid.tech/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Solid. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "higgsfield-ai-mcp",
+    "title": "Higgsfield",
+    "url": "https://higgsfield.ai/mcp",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Higgsfield. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "skillry-dev-ai-videos-opus-5-5",
+    "title": "Skillry",
+    "url": "https://skillry.dev/ai-videos/opus-5-5",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Skillry. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "waynechi-com-gamedevbench",
+    "title": "GameDevBench",
+    "url": "https://waynechi.com/gamedevbench/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "GameDevBench. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "benchlm-ai",
+    "title": "BenchLM",
+    "url": "https://benchlm.ai/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "BenchLM. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "dontdoit-tech",
+    "title": "Dont Do It",
+    "url": "https://dontdoit.tech/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "Dont Do It. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "skills-sh-emilkowalski-skills-emil-design-eng",
+    "title": "Skills",
+    "url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "skills.sh skill page.",
+    "why": "Shared agent skill.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "moh-gov-ge",
+    "title": "moh.gov.ge",
+    "url": "https://moh.gov.ge/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "moh.gov.ge. AI tool or resource.",
+    "why": "AI stack reference.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "synthid-com",
+    "title": "SynthID",
+    "url": "https://synthid.com/",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent"
+    ],
+    "about": "SynthID. AI content watermarking.",
+    "why": "Provenance for AI media.",
+    "related": [],
+    "image": null
+  },
+  {
+    "id": "beyz-ai-ru",
+    "title": "Beyz",
+    "url": "https://beyz.ai/ru",
+    "group": "ai",
+    "section": "AI & work",
+    "types": [
+      "agent",
+      "career"
+    ],
+    "about": "Beyz. AI job interview practice.",
+    "why": "Interview prep.",
+    "related": [],
+    "image": null
+  }
+]
